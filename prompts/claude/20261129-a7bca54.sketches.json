@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "The Maybe monad's fromMaybe function, which provides a default value when Nothing is encountered",
+      "resonance": "When you reach into absence, all you find is yourself — the default you provided all along.",
+      "draft": "import Data.Maybe\n\nyou :: Maybe String\nyou = Nothing\n\nwhatRemains = fromMaybe \"myself\" you"
+    },
+    {
+      "language": "Python",
+      "mechanism": "The __missing__ method on a dict subclass, which is called when a key is not found — returning the key itself",
+      "resonance": "Every question you ask of absence gives back only the question itself, the wanting renamed as having.",
+      "draft": "class Grief(dict):\n    def __missing__(self, key):\n        return key\n\nmemory = Grief()\nprint(memory[\"you\"])"
+    },
+    {
+      "language": "SQL",
+      "mechanism": "A LEFT JOIN where the right table is empty, producing NULL for every row — selecting COALESCE to fill the void with a constant",
+      "resonance": "You carry every name forward, but the column where they should have answered is always filled by the same quiet substitution.",
+      "draft": "CREATE TABLE everyone (name TEXT);\nCREATE TABLE those_who_stayed (name TEXT);\n\nINSERT INTO everyone VALUES ('morning');\nINSERT INTO everyone VALUES ('promise');\n\nSELECT e.name,\n       COALESCE(s.name, 'silence')\nFROM everyone e\nLEFT JOIN those_who_stayed s\nON e.name = s.name;"
+    }
+  ]
+}

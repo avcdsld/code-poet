@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership move semantics: passing a non-Copy value transfers it, and any later use is rejected at compile time.",
+      "resonance": "The compiler turns giving into absence: what has been handed over cannot be touched again.",
+      "draft": "struct Heart;\nfn take(_: Heart) {}\nfn main() {\n    let heart = Heart;\n    take(heart);\n    let _ = heart;\n}"
+    },
+    {
+      "language": "SQL",
+      "mechanism": "Three-valued logic: comparisons involving NULL evaluate to UNKNOWN, and WHERE keeps only TRUE rows.",
+      "resonance": "What is unknown cannot even prove itself to itself, so it disappears from the answer.",
+      "draft": "CREATE TABLE memories (x BOOLEAN);\nINSERT INTO memories VALUES (NULL);\nSELECT * FROM memories WHERE x = x;"
+    },
+    {
+      "language": "Ruby",
+      "mechanism": "An ensure clause runs during method exit even when return has already been chosen.",
+      "resonance": "A last utterance is guaranteed not by will but by the language's exit ritual.",
+      "draft": "def leave\n  return\nensure\n  puts \"I am still here\"\nend\nleave"
+    }
+  ]
+}

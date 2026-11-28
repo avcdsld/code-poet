@@ -1,0 +1,26 @@
+{
+  "day": "2026-11-29",
+  "timestamp": "2026-11-29T07-02-42",
+  "seed": "86009cc361823fe7",
+  "exceptionDay": true,
+  "language": "SQL",
+  "extension": "sql",
+  "lines": 5,
+  "poemFile": "20261129-6a9fbec.sql",
+  "poemSha256": "6a9fbec478cb29519fb98c94e6572436e9918d1234e5ab2ed83fd5995c41a096",
+  "discoveryPromptSha256": "4136e56359aab2a8642d254219f583bcc50d0f991b0d954642df715fa23af8e3",
+  "compositionPromptSha256": "70ccb5af3538bee4755413440b4fd23c032a97521619964bfcad17aae085fdc3",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "SQL",
+    "Ruby"
+  ],
+  "sketchMechanisms": [
+    "Ownership move semantics: passing a non-Copy value transfers it, and any later use is rejected at compile time.",
+    "Three-valued logic: comparisons involving NULL evaluate to UNKNOWN, and WHERE keeps only TRUE rows.",
+    "An ensure clause runs during method exit even when return has already been chosen."
+  ]
+}

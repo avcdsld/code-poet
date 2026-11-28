@@ -1,0 +1,26 @@
+{
+  "day": "2026-11-29",
+  "timestamp": "2026-11-29T07-03-11",
+  "seed": "86009cc361823fe7",
+  "exceptionDay": true,
+  "language": "Python",
+  "extension": "py",
+  "lines": 9,
+  "poemFile": "20261129-a7bca54.py",
+  "poemSha256": "a7bca5436f9299ddbec46fb44631598053bdce414c0e1cdce36285fb6f666217",
+  "discoveryPromptSha256": "4244f5e858b542a50584eb783bb52d88436b8adb9a596c99c7134b170ebd9d54",
+  "compositionPromptSha256": "83cb8d90679023e4ccb513bf3ca1bdafe2d5b92e9466649e3794cd3549f35e75",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Haskell",
+    "Python",
+    "SQL"
+  ],
+  "sketchMechanisms": [
+    "The Maybe monad's fromMaybe function, which provides a default value when Nothing is encountered",
+    "The __missing__ method on a dict subclass, which is called when a key is not found — returning the key itself",
+    "A LEFT JOIN where the right table is empty, producing NULL for every row — selecting COALESCE to fill the void with a constant"
+  ]
+}
