@@ -1,0 +1,26 @@
+{
+  "day": "2026-11-30",
+  "timestamp": "2026-11-30T07-02-48",
+  "seed": "e0b7c44611a45c9d",
+  "exceptionDay": false,
+  "language": "OCaml",
+  "extension": "ml",
+  "lines": 6,
+  "poemFile": "20261130-143ee79.ml",
+  "poemSha256": "143ee79a71ecb170452b15d207493afa6068b11f2411b638f57dc84e43e0ae6b",
+  "discoveryPromptSha256": "8c8931327f212f29861549d0aa67f5409476b7f23d2e1e03c005f350176086b8",
+  "compositionPromptSha256": "df14b71b98c6a09800121203186b6fe2fdb7349cd37719ccd2014d949b272e7a",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Elixir",
+    "OCaml"
+  ],
+  "sketchMechanisms": [
+    "Move semantics transfer ownership of a non-Copy value, and the compiler rejects any later use through the old binding.",
+    "The pin operator forces a pattern to match an existing binding instead of rebinding it, raising a match error when the value changes.",
+    "An empty variant has no possible constructors, so a refutation case is accepted as an exhaustive match over the impossible."
+  ]
+}

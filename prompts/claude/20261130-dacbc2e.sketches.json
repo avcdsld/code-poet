@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "The Maybe monad's fromMaybe function, which provides a default when something is Nothing",
+      "resonance": "When you reach for someone and find Nothing, you fall back on yourself — fromMaybe is the quiet mechanism of learning to be your own default.",
+      "draft": "self :: a -> Maybe a -> a\nself = fromMaybe\n\nyou = Nothing\n\nresult = self me you"
+    },
+    {
+      "language": "SQL",
+      "mechanism": "A LEFT JOIN where the right table has no matching row, producing NULLs for every column of the absent party",
+      "resonance": "You kept a seat for someone at every table; the join preserves your row but fills their columns with NULL — presence structured around an absence.",
+      "draft": "SELECT\n  me.day,\n  me.breath,\n  you.reply\nFROM days me\nLEFT JOIN answers you\n  ON me.question = you.listening\nWHERE you.reply IS NULL"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "Pattern matching on a receive block with an 'after' timeout clause — the process waits for a message that never arrives, then executes the timeout branch",
+      "resonance": "The actor sits in its own process, listening for a message that was never sent; after enough silence, it has to choose what to do with the waiting.",
+      "draft": "receive do\n  {:love, from} ->\n    send(from, {:love, self()})\nafter\n  :infinity ->\n    :still_here\nend"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "day": "2026-11-30",
+  "timestamp": "2026-11-30T07-03-15",
+  "seed": "e0b7c44611a45c9d",
+  "exceptionDay": false,
+  "language": "Elixir",
+  "extension": "exs",
+  "lines": 8,
+  "poemFile": "20261130-dacbc2e.exs",
+  "poemSha256": "dacbc2ebc222bc7098d92df3ecc29b2f9cf16fea875e6eb3e9293f5043027039",
+  "discoveryPromptSha256": "c141cb8ce66b241be2022dae68118c0956d19f37dc8319eab424c55ed6410b51",
+  "compositionPromptSha256": "10292abd71d9ac4bed6906744a20b36634c14b96f175c81844339f5f883bfeb5",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Haskell",
+    "SQL",
+    "Elixir"
+  ],
+  "sketchMechanisms": [
+    "The Maybe monad's fromMaybe function, which provides a default when something is Nothing",
+    "A LEFT JOIN where the right table has no matching row, producing NULLs for every column of the absent party",
+    "Pattern matching on a receive block with an 'after' timeout clause — the process waits for a message that never arrives, then executes the timeout branch"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Move semantics transfer ownership of a non-Copy value, and the compiler rejects any later use through the old binding.",
+      "resonance": "After surrender, the old name remains, but it no longer possesses what it names.",
+      "draft": "struct Gift;\nfn main() {\n    let self_ = Gift;\n    let other = self_;\n    let _ = self_;\n}"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "The pin operator forces a pattern to match an existing binding instead of rebinding it, raising a match error when the value changes.",
+      "resonance": "Fidelity to the first binding turns every attempted revision into refusal.",
+      "draft": "x = 0\n^x = 1"
+    },
+    {
+      "language": "OCaml",
+      "mechanism": "An empty variant has no possible constructors, so a refutation case is accepted as an exhaustive match over the impossible.",
+      "resonance": "Nothing can enter, and the absence of a body becomes the proof.",
+      "draft": "type never = |\nlet witness (x : never) =\n  match x with _ -> ."
+    }
+  ]
+}
