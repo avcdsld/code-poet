@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-01",
+  "timestamp": "2026-12-01T14-34-56",
+  "seed": "50282632e318d12a",
+  "exceptionDay": false,
+  "language": "Elixir",
+  "extension": "exs",
+  "lines": 7,
+  "poemFile": "20261201-0d0206a.exs",
+  "poemSha256": "0d0206a76333ce2e90c91184bfe26742ecf9e7b54abc923f5b71374f0cd26def",
+  "discoveryPromptSha256": "98d786fb9aad788954f3966611526a7fa6c21478c78dd8400d50683e2a04d23c",
+  "compositionPromptSha256": "e9af8fe8c4c17db466945119025cc91d424f0b0a97381912ea49fffe94c73e42",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "Elixir"
+  ],
+  "sketchMechanisms": [
+    "A non-Copy value is moved into a function call, so any later use of the same binding is rejected at compile time as use after move.",
+    "A data type with no constructors is uninhabited, making an empty case expression exhaustive because no possible value can reach it.",
+    "The pin operator in a pattern match forces comparison with an existing binding instead of allowing rebinding."
+  ]
+}

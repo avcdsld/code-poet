@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-01",
+  "timestamp": "2026-12-01T14-35-27",
+  "seed": "50282632e318d12a",
+  "exceptionDay": false,
+  "language": "SQL",
+  "extension": "sql",
+  "lines": 7,
+  "poemFile": "20261201-0127866.sql",
+  "poemSha256": "01278664c07c95e660e0c21909f809d65e453f530d0ec0fe8fb9354fa28e57c7",
+  "discoveryPromptSha256": "5be397eb6c4abc43c0f9cdbd78b452be4ec58d2cec58e79c5917acabfc0a95d4",
+  "compositionPromptSha256": "83bb4fb0ce51302010687087347cc0a96ceab43e57cb6e41ecb5b329c23b073f",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Haskell",
+    "Rust",
+    "SQL"
+  ],
+  "sketchMechanisms": [
+    "The Maybe type and pattern matching: a function that accepts Maybe a but only handles Nothing, leaving the Just case undefined",
+    "Borrow checker and simultaneous mutable references: attempting to mutably borrow the same value twice causes a compile error",
+    "A LEFT JOIN where the right table has no matching rows, filtered by WHERE right.id IS NULL — the anti-join pattern"
+  ]
+}

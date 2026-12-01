@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "The Maybe type and pattern matching: a function that accepts Maybe a but only handles Nothing, leaving the Just case undefined",
+      "resonance": "The only thing we know how to hold is absence; when something actually arrives, we have no pattern for it.",
+      "draft": "held :: Maybe a -> ()\nheld Nothing = ()"
+    },
+    {
+      "language": "Rust",
+      "mechanism": "Borrow checker and simultaneous mutable references: attempting to mutably borrow the same value twice causes a compile error",
+      "resonance": "Two people trying to change each other at the same time — the compiler knows this cannot work.",
+      "draft": "fn us(pair: &mut String) {\n    let you = &mut *pair;\n    let me = &mut *pair;\n    drop(you);\n    drop(me);\n}"
+    },
+    {
+      "language": "SQL",
+      "mechanism": "A LEFT JOIN where the right table has no matching rows, filtered by WHERE right.id IS NULL — the anti-join pattern",
+      "resonance": "We define what was lost not by finding it, but by joining everything and keeping only the gaps.",
+      "draft": "SELECT remembered.moment\nFROM everything remembered\nLEFT JOIN kept\nON remembered.moment = kept.moment\nWHERE kept.moment IS NULL"
+    }
+  ]
+}

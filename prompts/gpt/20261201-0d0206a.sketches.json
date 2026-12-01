@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "A non-Copy value is moved into a function call, so any later use of the same binding is rejected at compile time as use after move.",
+      "resonance": "What has truly been given away cannot be offered a second time.",
+      "draft": "struct Heart;\nfn give(x: Heart) {}\nfn main() {\n    let heart = Heart;\n    give(heart);\n    give(heart);\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "A data type with no constructors is uninhabited, making an empty case expression exhaustive because no possible value can reach it.",
+      "resonance": "From an absence that can never arrive, every answer is vacuously permitted.",
+      "draft": "{-# LANGUAGE EmptyCase #-}\ndata Gone\nanswer :: Gone -> a\nanswer x = case x of {}"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "The pin operator in a pattern match forces comparison with an existing binding instead of allowing rebinding.",
+      "resonance": "A prior vow cannot be renamed just to survive the present.",
+      "draft": "x = 1\ncase 2 do\n  ^x -> 0\n  _ -> 1\nend"
+    }
+  ]
+}
