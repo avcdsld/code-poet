@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-02",
+  "timestamp": "2026-12-02T21-57-25",
+  "seed": "abb32119a9aa0dca",
+  "exceptionDay": false,
+  "language": "Erlang",
+  "extension": "erl",
+  "lines": 7,
+  "poemFile": "20261202-4a0d7c6.erl",
+  "poemSha256": "4a0d7c64144a72f118cf3fdab297463bf4642b924fb4f8d730c27ddd5682f14b",
+  "discoveryPromptSha256": "0aacfbe7cf9899d593b126017a0479564d3c25f6d326f8c1459cef2c828d33ba",
+  "compositionPromptSha256": "fa40d31ac6c7e2160506aecebb6cd92674ee8435be701050d129b27abbc8284c",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "Erlang"
+  ],
+  "sketchMechanisms": [
+    "Ownership moves make a value unusable after it has been passed to a function that takes it by value; the second use is rejected at compile time.",
+    "Non-strict evaluation allows an infinite recursive list to exist as long as only a finite demanded part is evaluated.",
+    "Variables are single-assignment pattern bindings, so rebinding an already bound variable to a different value causes a match failure."
+  ]
+}

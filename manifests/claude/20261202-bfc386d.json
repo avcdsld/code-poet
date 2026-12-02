@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-02",
+  "timestamp": "2026-12-02T21-57-57",
+  "seed": "abb32119a9aa0dca",
+  "exceptionDay": false,
+  "language": "Haskell",
+  "extension": "hs",
+  "lines": 6,
+  "poemFile": "20261202-bfc386d.hs",
+  "poemSha256": "bfc386d1dcde6dbabeef488ceb1153af63cafd4968462f18d27296a9faa43731",
+  "discoveryPromptSha256": "5d865a4132ba390b8ec7fa4cded97b8bf13dae8bd9e1c2c041028801587806eb",
+  "compositionPromptSha256": "a42c54f6a4bb141b48314b1cb6747924b104d4498d388fefd2726d69aa1174e5",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Haskell",
+    "Rust",
+    "C"
+  ],
+  "sketchMechanisms": [
+    "The Maybe monad's fromMaybe function, which provides a default when a value is Nothing",
+    "Dropping a value by shadowing it with a new binding of the same name — the original is silently destroyed",
+    "A void pointer that is cast but never dereferenced — it could be anything, but accessing it is undefined behavior"
+  ]
+}

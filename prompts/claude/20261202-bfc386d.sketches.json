@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "The Maybe monad's fromMaybe function, which provides a default when a value is Nothing",
+      "resonance": "When you reach for someone and find Nothing, you must become enough for yourself.",
+      "draft": "enough :: a -> Maybe a -> a\nenough myself you = case you of\n  Nothing -> myself\n  Just _  -> myself"
+    },
+    {
+      "language": "Rust",
+      "mechanism": "Dropping a value by shadowing it with a new binding of the same name — the original is silently destroyed",
+      "resonance": "We become someone new by letting the old self be quietly dropped, and no one witnesses the destruction.",
+      "draft": "fn grow() {\n    let self_ = Old;\n    let self_ = New;\n}"
+    },
+    {
+      "language": "C",
+      "mechanism": "A void pointer that is cast but never dereferenced — it could be anything, but accessing it is undefined behavior",
+      "resonance": "Potential without commitment: the moment you try to know what it truly is, everything falls apart.",
+      "draft": "void * promise;\nvoid hold(void *p) {\n    promise = p;\n}\nvoid reach() {\n    *(int *)promise;\n}"
+    }
+  ]
+}

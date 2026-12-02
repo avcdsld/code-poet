@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership moves make a value unusable after it has been passed to a function that takes it by value; the second use is rejected at compile time.",
+      "resonance": "What is wholly given cannot be given again by the one who no longer has it.",
+      "draft": "struct Heart;\n\nfn give(_: Heart) {}\n\nfn main() {\n    let mine = Heart;\n    give(mine);\n    give(mine);\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Non-strict evaluation allows an infinite recursive list to exist as long as only a finite demanded part is evaluated.",
+      "resonance": "The beginning can be held without requiring the end to arrive.",
+      "draft": "forever = 0 : forever\nfirst = head forever\n\nmain = print first"
+    },
+    {
+      "language": "Erlang",
+      "mechanism": "Variables are single-assignment pattern bindings, so rebinding an already bound variable to a different value causes a match failure.",
+      "resonance": "A vow is not overwritten; it either remains itself or breaks the world around it.",
+      "draft": "-module(vow).\n-export([break/0]).\n\nbreak() ->\n    X = 1,\n    X = 2."
+    }
+  ]
+}
