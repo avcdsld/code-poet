@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-04",
+  "timestamp": "2026-12-04T02-05-10",
+  "seed": "e90c73e27bd79b14",
+  "exceptionDay": false,
+  "language": "Rust",
+  "extension": "rs",
+  "lines": 7,
+  "poemFile": "20261204-8950b03.rs",
+  "poemSha256": "8950b039b84485ab5b878a0813a73c7dae8c60235a88d04021d060c956cb1bb7",
+  "discoveryPromptSha256": "f9076941d8bd60923d6d0f2d5ea6ef8ebcabfaa1be3e12642262b00d9ec75153",
+  "compositionPromptSha256": "f1882d098b89d1d3389124efcc7de6ea16ba8b967b75659d427f04662155f6bf",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Rust",
+    "TypeScript",
+    "Scala"
+  ],
+  "sketchMechanisms": [
+    "Ownership move semantics — after a value is moved to another binding, the original binding is no longer valid and cannot be used",
+    "The 'never' return type indicates a function that can never successfully return — it must diverge or throw",
+    "A sealed trait with exhaustive pattern matching — the compiler warns if any case is unhandled, but here every case maps to the same outcome"
+  ]
+}

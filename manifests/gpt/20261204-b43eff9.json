@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-04",
+  "timestamp": "2026-12-04T02-04-26",
+  "seed": "e90c73e27bd79b14",
+  "exceptionDay": false,
+  "language": "Rust",
+  "extension": "rs",
+  "lines": 10,
+  "poemFile": "20261204-b43eff9.rs",
+  "poemSha256": "b43eff93b8362f5398da0fc958fa237c9555edbc379cded7512a38d5131af84f",
+  "discoveryPromptSha256": "ce0b56269338ff9c04b8bcb7c931c6a26ee963a99072cd5410bf4aa75fce538c",
+  "compositionPromptSha256": "3be9633005b7bff4952dfd6b1e435e7480566151ef10b6c0ba25a753a327088e",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "Swift"
+  ],
+  "sketchMechanisms": [
+    "Move semantics: passing a non-Copy value transfers ownership, and any later use of the old binding is rejected at compile time.",
+    "Non-strict evaluation: undefined can exist inside an expression without causing failure if that part is never demanded.",
+    "Weak references do not retain an object and are automatically set to nil when the last strong reference disappears."
+  ]
+}

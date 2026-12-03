@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership move semantics — after a value is moved to another binding, the original binding is no longer valid and cannot be used",
+      "resonance": "Giving yourself to someone means you no longer have yourself; the compiler enforces the irreversibility of devotion.",
+      "draft": "fn main() {\n    let myself = String::new();\n    let you = myself;\n    let _ = myself;\n}"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type indicates a function that can never successfully return — it must diverge or throw",
+      "resonance": "A promise to stay is a function that, by its own type signature, can never finish leaving.",
+      "draft": "function stay(): never {\n    stay();\n}"
+    },
+    {
+      "language": "Scala",
+      "mechanism": "A sealed trait with exhaustive pattern matching — the compiler warns if any case is unhandled, but here every case maps to the same outcome",
+      "resonance": "No matter which form grief takes, the body responds the same way; exhaustiveness checking confirms there is no escape case.",
+      "draft": "sealed trait Loss\ncase object Sudden extends Loss\ncase object Slow extends Loss\ncase object Expected extends Loss\n\ndef feel(l: Loss): Unit = l match {\n  case Sudden   => ()\n  case Slow     => ()\n  case Expected => ()\n}"
+    }
+  ]
+}

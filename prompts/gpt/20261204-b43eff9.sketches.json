@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Move semantics: passing a non-Copy value transfers ownership, and any later use of the old binding is rejected at compile time.",
+      "resonance": "What is truly given away cannot be held afterward by the one who gave it.",
+      "draft": "struct Heart;\n\nfn give(_: Heart) {}\n\nfn main() {\n    let mine = Heart;\n    give(mine);\n    mine;\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Non-strict evaluation: undefined can exist inside an expression without causing failure if that part is never demanded.",
+      "resonance": "Some absences can be carried safely as long as no one forces them to answer.",
+      "draft": "unneeded = undefined\n\nkept = const () unneeded\n\nmain = print kept"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "Weak references do not retain an object and are automatically set to nil when the last strong reference disappears.",
+      "resonance": "A ghost may point toward a body, but it cannot keep that body here.",
+      "draft": "class Body {}\n\nweak var ghost: Body?\ndo {\n    let body = Body()\n    ghost = body\n}\nghost"
+    }
+  ]
+}
