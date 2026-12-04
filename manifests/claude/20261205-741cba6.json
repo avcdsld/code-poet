@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-05",
+  "timestamp": "2026-12-05T07-22-44",
+  "seed": "5f535dda81b1c5d0",
+  "exceptionDay": false,
+  "language": "C",
+  "extension": "c",
+  "lines": 9,
+  "poemFile": "20261205-741cba6.c",
+  "poemSha256": "741cba6b5dbf01afd76bab1441caa411d79f3dbd56d1ebefc1b2277110cee8a2",
+  "discoveryPromptSha256": "89df100662c85f5e6f20b125124dc51718b08a93484279a2682e39003317b5b9",
+  "compositionPromptSha256": "4f2b33019eeaefbedd43f1df039ba5faec275bb149a0902dead638b1fd548828",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "TypeScript",
+    "Scala",
+    "C"
+  ],
+  "sketchMechanisms": [
+    "The 'never' return type indicates a function that can never successfully return — it must throw or loop forever.",
+    "A sealed trait with no implementations makes pattern matching impossible — the compiler knows there are no cases to handle, so the match block stays empty.",
+    "The 'volatile' keyword tells the compiler a variable may change at any time, from outside the program's control — it must never be optimized away or cached."
+  ]
+}

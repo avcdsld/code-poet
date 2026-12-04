@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "A self-recursive polymorphic binding denotes bottom, which type-checks as any type but diverges whenever it is evaluated.",
+      "resonance": "The absence can be promised in every form, but becomes unreachable the moment it is demanded.",
+      "draft": "absence :: a\nabsence = absence\n\nheld :: Int\nheld = absence"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "A weak reference to a class instance is automatically set to nil when no strong references remain.",
+      "resonance": "What is not held strongly enough disappears without accusation, leaving only the language to admit it is gone.",
+      "draft": "final class Memory {}\nweak var memory: Memory?\ndo {\n  let body = Memory()\n  memory = body\n}\nmemory == nil"
+    },
+    {
+      "language": "Ruby",
+      "mechanism": "An ensure clause runs even when the method exits early with return.",
+      "resonance": "Departure cannot cancel what must still happen afterward.",
+      "draft": "def leave\n  return\nensure\n  @after = true\nend\n\nleave"
+    }
+  ]
+}

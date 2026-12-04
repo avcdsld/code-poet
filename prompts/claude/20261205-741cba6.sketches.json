@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type indicates a function that can never successfully return — it must throw or loop forever.",
+      "resonance": "A promise to stay becomes a type-level guarantee: a function that returns 'never' is one that, by definition, cannot leave.",
+      "draft": "function stay(): never {\n  while (true) {\n    stay();\n  }\n}"
+    },
+    {
+      "language": "Scala",
+      "mechanism": "A sealed trait with no implementations makes pattern matching impossible — the compiler knows there are no cases to handle, so the match block stays empty.",
+      "resonance": "Grief has no cases you can match against; the type system confirms there is nothing you can do with it.",
+      "draft": "sealed trait Grief\n\ndef cope(g: Grief): Nothing = g match {\n}"
+    },
+    {
+      "language": "C",
+      "mechanism": "The 'volatile' keyword tells the compiler a variable may change at any time, from outside the program's control — it must never be optimized away or cached.",
+      "resonance": "Marking memory as volatile means you can never assume it will stay the same, yet you must keep reading it — the way you keep checking on someone you cannot predict.",
+      "draft": "volatile int you;\n\nint main() {\n  for (;;)\n    you;\n  return 0;\n}"
+    }
+  ]
+}

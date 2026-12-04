@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-05",
+  "timestamp": "2026-12-05T07-22-16",
+  "seed": "5f535dda81b1c5d0",
+  "exceptionDay": false,
+  "language": "Ruby",
+  "extension": "rb",
+  "lines": 11,
+  "poemFile": "20261205-26d7a95.rb",
+  "poemSha256": "26d7a956e33c1a3297f2ebceb5c46f2c8d935e76aafefb723cd1b01de75d21b0",
+  "discoveryPromptSha256": "75ff5008bdc838abbc3f9e083f30294078bd9a9b6da9a09438a877daf6a886ed",
+  "compositionPromptSha256": "fde0f2d4cb534e7db4a821981cee31b6e1a27db7f81b96482e2e0c0ef581fa85",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Haskell",
+    "Swift",
+    "Ruby"
+  ],
+  "sketchMechanisms": [
+    "A self-recursive polymorphic binding denotes bottom, which type-checks as any type but diverges whenever it is evaluated.",
+    "A weak reference to a class instance is automatically set to nil when no strong references remain.",
+    "An ensure clause runs even when the method exits early with return."
+  ]
+}
