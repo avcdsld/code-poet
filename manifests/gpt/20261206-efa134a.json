@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-06",
+  "timestamp": "2026-12-06T07-11-45",
+  "seed": "7aa86fb75bec8ea5",
+  "exceptionDay": false,
+  "language": "JavaScript",
+  "extension": "js",
+  "lines": 4,
+  "poemFile": "20261206-efa134a.js",
+  "poemSha256": "efa134acbf27791bf05a819703ee5067643d90eea67150dc6762ad5e5f6b7ab2",
+  "discoveryPromptSha256": "b98554b8958ad0bc3f48623be7ab9e45a892e91311021d3fdfbf49d622f20b77",
+  "compositionPromptSha256": "3ebd50b196db38dac36c7bb62ecfca31847877630475b8ce7b5f8ce896697ee7",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Haskell",
+    "JavaScript",
+    "Python"
+  ],
+  "sketchMechanisms": [
+    "A self-recursive binding can be assigned the fully polymorphic type a; as bottom, it typechecks as anything but never produces a value when demanded.",
+    "IEEE-754 NaN is the only JavaScript number for which strict equality with itself is false.",
+    "del removes a name binding, not the object; the object remains alive while another reference still points to it."
+  ]
+}

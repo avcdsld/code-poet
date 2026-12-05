@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Swift",
+      "mechanism": "Optional chaining — when any link in the chain is nil, the entire expression silently evaluates to nil without error",
+      "resonance": "One missing person in a lineage of care causes everything downstream to quietly become nothing.",
+      "draft": "let warmth = mother?.mother?.mother?.hands\n// nil"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type indicates a function that cannot return — it either throws or loops forever",
+      "resonance": "A promise to stay becomes a function that structurally cannot finish, bound by the type system to never resolve.",
+      "draft": "function stay(): never {\n  while (true) {\n    // still here\n  }\n}"
+    },
+    {
+      "language": "Kotlin",
+      "mechanism": "The 'sealed class' requires exhaustive 'when' matching — the compiler forces you to handle every possible case, including the ones you want to ignore",
+      "resonance": "Grief demands you face every form it takes; the language refuses to let you skip the ones that hurt.",
+      "draft": "sealed class Loss {\n  object Sudden : Loss()\n  object Slow : Loss()\n  object Expected : Loss()\n  object Forgotten : Loss()\n}\n\nfun face(it: Loss): Unit = when(it) {\n  is Loss.Sudden -> Unit\n  is Loss.Slow -> Unit\n  is Loss.Expected -> Unit\n  is Loss.Forgotten -> Unit\n}"
+    }
+  ]
+}

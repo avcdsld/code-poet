@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-06",
+  "timestamp": "2026-12-06T07-12-13",
+  "seed": "7aa86fb75bec8ea5",
+  "exceptionDay": false,
+  "language": "Kotlin",
+  "extension": "kt",
+  "lines": 15,
+  "poemFile": "20261206-2920f88.kt",
+  "poemSha256": "2920f88226fb7af860f1c09e0cc5cd2955c5aa57d8139360c2645d4dccef03d9",
+  "discoveryPromptSha256": "262a69e80c84293345c2ddf29cf3c5dc9761e6d607a9bd63acc5307345a860ef",
+  "compositionPromptSha256": "cd5557df060c5807d31525360e3ee424c10b49a03e49ac6abf46c5decc8fc808",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Swift",
+    "TypeScript",
+    "Kotlin"
+  ],
+  "sketchMechanisms": [
+    "Optional chaining — when any link in the chain is nil, the entire expression silently evaluates to nil without error",
+    "The 'never' return type indicates a function that cannot return — it either throws or loops forever",
+    "The 'sealed class' requires exhaustive 'when' matching — the compiler forces you to handle every possible case, including the ones you want to ignore"
+  ]
+}

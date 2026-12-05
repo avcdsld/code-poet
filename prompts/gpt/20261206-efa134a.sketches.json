@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "A self-recursive binding can be assigned the fully polymorphic type a; as bottom, it typechecks as anything but never produces a value when demanded.",
+      "resonance": "The absence that can promise every form becomes real only as an endless refusal to arrive.",
+      "draft": "answer :: a\nanswer = answer"
+    },
+    {
+      "language": "JavaScript",
+      "mechanism": "IEEE-754 NaN is the only JavaScript number for which strict equality with itself is false.",
+      "resonance": "A self can be present, named, and still fail the test of being identical to itself.",
+      "draft": "const self = NaN\nconst same = self === self\nconst apart = self !== self"
+    },
+    {
+      "language": "Python",
+      "mechanism": "del removes a name binding, not the object; the object remains alive while another reference still points to it.",
+      "resonance": "Erasing a name is not the same as destroying what another still holds.",
+      "draft": "you = object()\nme = you\ndel you\nme"
+    }
+  ]
+}
