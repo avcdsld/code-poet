@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "Lazy evaluation permits a self-referential infinite list to exist, while only the demanded finite prefix is evaluated.",
+      "resonance": "The endless can be real without being fully consumed; one small present is enough to prove it.",
+      "draft": "forever = () : forever\nfirst = take 1 forever\nmain = print first"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "ARC zeroing weak references automatically become nil when the referenced object has no strong owner.",
+      "resonance": "What is not held does not need to be destroyed; it simply becomes absence.",
+      "draft": "final class Memory {}\nweak var echo: Memory?\ndo {\n    let touch = Memory()\n    echo = touch\n}\nlet empty = echo == nil"
+    },
+    {
+      "language": "Python",
+      "mechanism": "Default argument values are evaluated once at function definition time and reused across calls.",
+      "resonance": "A place meant to be new each time quietly keeps everything it has ever been given.",
+      "draft": "def keep(x=[]):\n    x.append(None)\n    return x\n\na = keep()\nb = keep()\na is b"
+    }
+  ]
+}

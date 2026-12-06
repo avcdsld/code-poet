@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-07",
+  "timestamp": "2026-12-07T07-16-19",
+  "seed": "b90a0e1b6b84f3d9",
+  "exceptionDay": false,
+  "language": "Python",
+  "extension": "py",
+  "lines": 9,
+  "poemFile": "20261207-2b0c897.py",
+  "poemSha256": "2b0c8972b9c9f5d1595c2b59a6a4391af9e05682e552483dcc9f47c19afd33d4",
+  "discoveryPromptSha256": "5f42031643843d7ede7e810b80efbb926fed1533cf4a0e962a66eaeb020097af",
+  "compositionPromptSha256": "b050dc84ee05af023868fae75b0f27072bbb204a525afafef8d18ae64aa35da5",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Haskell",
+    "Swift",
+    "Python"
+  ],
+  "sketchMechanisms": [
+    "Lazy evaluation permits a self-referential infinite list to exist, while only the demanded finite prefix is evaluated.",
+    "ARC zeroing weak references automatically become nil when the referenced object has no strong owner.",
+    "Default argument values are evaluated once at function definition time and reused across calls."
+  ]
+}

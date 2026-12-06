@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Swift",
+      "mechanism": "Optional chaining — accessing a property through a chain of optionals returns nil and silently stops evaluation the moment any link is missing",
+      "resonance": "The search for belonging quietly collapses the instant any connection in the chain is absent, and no error is raised — it simply yields nothing.",
+      "draft": "struct World { var city: City? }\nstruct City { var street: Street? }\nstruct Street { var home: Home? }\nstruct Home { var you: You? }\nstruct You { var here: Bool { true } }\n\nlet world: World? = World()\nlet found = world?.city?.street?.home?.you?.here"
+    },
+    {
+      "language": "Ruby",
+      "mechanism": "method_missing — when an object receives a message it doesn't understand, method_missing is invoked as a last resort, turning every unanswered call into a single handler",
+      "resonance": "No matter what you ask of grief, it answers the same way — every unknown message falls into one reply.",
+      "draft": "class Grief\n  def method_missing(*)\n    self\n  end\nend\n\ng = Grief.new\ng.forget.move_on.heal.let_go"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type — a function typed as returning 'never' is one that cannot possibly complete normally; the type system enforces that no value can ever come back",
+      "resonance": "A promise typed so that fulfillment is structurally impossible — the language itself guarantees nothing is returned.",
+      "draft": "function wait_for_you(): never {\n  for (;;) { }\n}"
+    }
+  ]
+}
