@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-08",
+  "timestamp": "2026-12-08T13-04-38",
+  "seed": "83c79fdf587a2227",
+  "exceptionDay": false,
+  "language": "Prolog",
+  "extension": "pl",
+  "lines": 7,
+  "poemFile": "20261208-9663b71.pl",
+  "poemSha256": "9663b717b87685f20711dc7267cf2415610e823a9238c3aed6dfcbd8188d75ad",
+  "discoveryPromptSha256": "69899397901539f69d2b9221e9cbb61eabaf1189476c7c7e363508022d1e2ee4",
+  "compositionPromptSha256": "1a7eee890f94bfea3c8747ca7c945a8c78643aab515baac41f2be22d164f3775",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Swift",
+    "TypeScript",
+    "Prolog"
+  ],
+  "sketchMechanisms": [
+    "Optional chaining — accessing a property on nil silently returns nil, propagating absence through every subsequent access without error",
+    "The 'never' return type — a function typed as returning 'never' is one that cannot possibly return; the type system enforces that execution never comes back",
+    "Unification failure — a query that cannot unify with any fact or rule simply fails, returning 'false' as the universe's quiet denial"
+  ]
+}

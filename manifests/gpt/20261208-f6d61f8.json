@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-08",
+  "timestamp": "2026-12-08T13-03-06",
+  "seed": "83c79fdf587a2227",
+  "exceptionDay": false,
+  "language": "Swift",
+  "extension": "swift",
+  "lines": 11,
+  "poemFile": "20261208-f6d61f8.swift",
+  "poemSha256": "f6d61f809ef7ae17e610f2fc2cf488f40f7579e49b9689a9b1d13d0021ed8882",
+  "discoveryPromptSha256": "730ccfe2b174143073f699f2dc868a27a1e5a1e1133c33c424a8bacc36440e54",
+  "compositionPromptSha256": "41678af59e74ed8ece620983d93146cdeb5339681fe147cff6033bbec4d16bd1",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Go",
+    "Swift",
+    "Ada"
+  ],
+  "sketchMechanisms": [
+    "A receive from a closed channel completes immediately, yielding the element type's zero value and ok == false.",
+    "ARC weak references do not retain their target and are automatically set to nil when the target is deallocated.",
+    "A constrained subtype enforces its range at assignment and raises Constraint_Error when a value exceeds it."
+  ]
+}

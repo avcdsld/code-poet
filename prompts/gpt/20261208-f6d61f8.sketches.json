@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Go",
+      "mechanism": "A receive from a closed channel completes immediately, yielding the element type's zero value and ok == false.",
+      "resonance": "After the channel is closed, absence still arrives, but it arrives marked false.",
+      "draft": "package main\n\nfunc main() {\n    ch := make(chan int)\n    close(ch)\n    v, ok := <-ch\n    _, _ = v, ok\n}"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "ARC weak references do not retain their target and are automatically set to nil when the target is deallocated.",
+      "resonance": "What is remembered without being held disappears the moment its own life ends.",
+      "draft": "final class Body {}\nfinal class Witness {\n    weak var kept: Body?\n}\nlet witness = Witness()\ndo {\n    let body = Body()\n    witness.kept = body\n}\nwitness.kept"
+    },
+    {
+      "language": "Ada",
+      "mechanism": "A constrained subtype enforces its range at assignment and raises Constraint_Error when a value exceeds it.",
+      "resonance": "A declared capacity does not stretch for more feeling; it breaks at the boundary.",
+      "draft": "procedure Enough is\n   subtype Heart is Integer range 0 .. 1;\n   Mine : Heart := 1;\nbegin\n   Mine := Mine + 1;\nend Enough;"
+    }
+  ]
+}

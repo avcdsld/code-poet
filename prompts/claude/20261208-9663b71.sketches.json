@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Swift",
+      "mechanism": "Optional chaining — accessing a property on nil silently returns nil, propagating absence through every subsequent access without error",
+      "resonance": "When someone is gone, every question you ask about them returns nothing, quietly, without crashing, without complaint.",
+      "draft": "let you: Person? = nil\nlet answer = you?.voice?.lastWords?.meaning"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type — a function typed as returning 'never' is one that cannot possibly return; the type system enforces that execution never comes back",
+      "resonance": "Some promises are kept precisely because there is no mechanism by which they could be broken.",
+      "draft": "function stay(): never {\n  while (true) {\n    stay();\n  }\n}"
+    },
+    {
+      "language": "Prolog",
+      "mechanism": "Unification failure — a query that cannot unify with any fact or rule simply fails, returning 'false' as the universe's quiet denial",
+      "resonance": "You can ask the world whether you were loved, but if no fact was ever declared, the answer is not error — it is simply no.",
+      "draft": "loved(_, me) :- fail.\n\n?- loved(anyone, me)."
+    }
+  ]
+}
