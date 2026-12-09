@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-09",
+  "timestamp": "2026-12-09T10-11-44",
+  "seed": "772ec56887c924a0",
+  "exceptionDay": false,
+  "language": "Agda",
+  "extension": "agda",
+  "lines": 6,
+  "poemFile": "20261209-e620f29.agda",
+  "poemSha256": "e620f29b1bedd2433585385e13ba73b82750ce51982223a209e254c90f0e0a82",
+  "discoveryPromptSha256": "a78cd13f999e966335b43c02abbb125e9ada9baadcf3c48b6abaa2af05a54ef2",
+  "compositionPromptSha256": "2bb99df029768282b0d287092758078af41ed43c72d618dfb38d8806642ac21e",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Haskell",
+    "Agda",
+    "Prolog"
+  ],
+  "sketchMechanisms": [
+    "Lazy evaluation and sharing allow a self-referential infinite list to be defined, while head demands only the first cell.",
+    "Empty type elimination with the absurd pattern; a clause for an impossible argument needs no right-hand side and can produce any type.",
+    "Negation as failure via \\+/1 treats a goal as false when proof search cannot establish it in the closed program."
+  ]
+}

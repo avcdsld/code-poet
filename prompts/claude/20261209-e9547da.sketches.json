@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Swift",
+      "mechanism": "Optional chaining — when any link in the chain is nil, the entire expression silently evaluates to nil, propagating absence without error",
+      "resonance": "Reaching through a chain of connections to find someone, only for the whole path to collapse into nothing the moment one link is missing.",
+      "draft": "let you: Person? = nil\nlet answer = you?.heart?.door?.knock()\n// nil"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type — a function typed as returning 'never' is one that cannot possibly return; the type system enforces that execution never comes back",
+      "resonance": "A promise is made in a type that guarantees it will never be fulfilled — the function enters but nothing ever comes back.",
+      "draft": "function wait_for_you(): never {\n  while (true) {}\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "A recursive type where unwrapping always yields another layer of the same wrapper — an infinitely nested structure that can never reach a base value",
+      "resonance": "Every time you think you've arrived at the core of someone, you find only another layer of the same question.",
+      "draft": "newtype You = You You\n\nunwrap :: You -> You\nunwrap (You y) = unwrap y"
+    }
+  ]
+}

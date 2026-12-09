@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-09",
+  "timestamp": "2026-12-09T10-12-35",
+  "seed": "772ec56887c924a0",
+  "exceptionDay": false,
+  "language": "Haskell",
+  "extension": "hs",
+  "lines": 6,
+  "poemFile": "20261209-e9547da.hs",
+  "poemSha256": "e9547da24646cb4b661ba09890ab6565d2f74b0b1ae62c5fa36df5c0cad86df7",
+  "discoveryPromptSha256": "ce2e5dc2f7471312c6bc8a15da4505e74acdb0436a1827b080d38f83d73df140",
+  "compositionPromptSha256": "197d7414e094e15528ccf18b13eb05f9e7eea4c090a9a18b4c5e1d4acdee8eca",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Swift",
+    "TypeScript",
+    "Haskell"
+  ],
+  "sketchMechanisms": [
+    "Optional chaining — when any link in the chain is nil, the entire expression silently evaluates to nil, propagating absence without error",
+    "The 'never' return type — a function typed as returning 'never' is one that cannot possibly return; the type system enforces that execution never comes back",
+    "A recursive type where unwrapping always yields another layer of the same wrapper — an infinitely nested structure that can never reach a base value"
+  ]
+}

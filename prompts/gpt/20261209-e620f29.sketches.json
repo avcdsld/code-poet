@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "Lazy evaluation and sharing allow a self-referential infinite list to be defined, while head demands only the first cell.",
+      "resonance": "An endless thing can be real without being survived, because only the nearest unit is forced.",
+      "draft": "x :: [()]\nx = () : x\n\ny :: ()\ny = head x"
+    },
+    {
+      "language": "Agda",
+      "mechanism": "Empty type elimination with the absurd pattern; a clause for an impossible argument needs no right-hand side and can produce any type.",
+      "resonance": "From an impossible witness, every conclusion is available, but no one can arrive to claim it.",
+      "draft": "data ⊥ : Set where\n\nabsurd : {A : Set} -> ⊥ -> A\nabsurd ()"
+    },
+    {
+      "language": "Prolog",
+      "mechanism": "Negation as failure via \\+/1 treats a goal as false when proof search cannot establish it in the closed program.",
+      "resonance": "What cannot be proven against a thing becomes the fragile shape of its release.",
+      "draft": "p(a) :- \\+ q(a).\nq(a) :- r(a)."
+    }
+  ]
+}
