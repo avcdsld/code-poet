@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership transfer (move semantics) — once a value is moved, the original binding becomes inaccessible, enforced at compile time.",
+      "resonance": "Giving yourself to someone means you can no longer access who you were before; the compiler itself forbids return.",
+      "draft": "fn main() {\n    let myself = String::new();\n    let you = myself;\n    let _ = myself;\n}"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "Weak references — a weak var automatically becomes nil when the referenced object is deallocated, requiring optional unwrapping to access.",
+      "resonance": "A bond declared weak will silently become nothing the moment the other party disappears, and every attempt to reach them must confront that absence.",
+      "draft": "class Someone {\n    var name = true\n}\nvar held: Someone? = Someone()\nweak var remembered: Someone? = held\nheld = nil\nif let _ = remembered {\n} else {\n}"
+    },
+    {
+      "language": "Go",
+      "mechanism": "A goroutine sending on an unbuffered channel blocks forever if no one is listening, causing a fatal deadlock detected at runtime.",
+      "resonance": "Speaking into silence — when no one is there to receive what you offer, the entire world stops.",
+      "draft": "package main\nfunc main() {\n    ch := make(chan struct{})\n    ch <- struct{}{}\n}"
+    }
+  ]
+}

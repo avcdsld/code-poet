@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-10",
+  "timestamp": "2026-12-10T14-33-20",
+  "seed": "5aa6a647a19bb785",
+  "exceptionDay": false,
+  "language": "Go",
+  "extension": "go",
+  "lines": 7,
+  "poemFile": "20261210-e80336c.go",
+  "poemSha256": "e80336c32e9b9035ca0bf88a64c4eebcf8f5485b20517d662d074daae0d6df81",
+  "discoveryPromptSha256": "076ea02cc19bdf13bfd310e48630dd85b4e97994d04ce28810ec67bcdfeee1bc",
+  "compositionPromptSha256": "3ea2e656df636680cf66487ca38f71ef5251eaabb6350348a6efecc05113bf0f",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Rust",
+    "Swift",
+    "Go"
+  ],
+  "sketchMechanisms": [
+    "Ownership transfer (move semantics) — once a value is moved, the original binding becomes inaccessible, enforced at compile time.",
+    "Weak references — a weak var automatically becomes nil when the referenced object is deallocated, requiring optional unwrapping to access.",
+    "A goroutine sending on an unbuffered channel blocks forever if no one is listening, causing a fatal deadlock detected at runtime."
+  ]
+}

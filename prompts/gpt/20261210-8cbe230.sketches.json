@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Prolog",
+      "mechanism": "Negation as failure: `\\+ goal` succeeds when the program cannot prove the goal.",
+      "resonance": "Forgetting is made from the absence of evidence; what cannot be found becomes officially gone.",
+      "draft": "remembered(mother) :- fail.\nforgotten(X) :- \\+ remembered(X)."
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Lazy evaluation allows an infinite self-referential value, while only the demanded part is evaluated.",
+      "resonance": "The endless future can exist without being lived; only today is forced into being.",
+      "draft": "days = 1 : days\ntoday = head days\nmain = print today"
+    },
+    {
+      "language": "Ada",
+      "mechanism": "A constrained subtype enforces its range at elaboration, raising `Constraint_Error` for a value outside it.",
+      "resonance": "A life defined as one breath cannot be assigned a second.",
+      "draft": "procedure Boundary is\n   subtype Breath is Integer range 1 .. 1;\n   Last : Breath := 2;\nbegin\n   null;\nend Boundary;"
+    }
+  ]
+}

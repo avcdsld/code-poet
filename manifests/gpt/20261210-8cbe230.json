@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-10",
+  "timestamp": "2026-12-10T14-32-55",
+  "seed": "5aa6a647a19bb785",
+  "exceptionDay": false,
+  "language": "Prolog",
+  "extension": "pl",
+  "lines": 3,
+  "poemFile": "20261210-8cbe230.pl",
+  "poemSha256": "8cbe230e70df48ee7f9041775908315d500c21ffc52093c462bdcc36e19bbf81",
+  "discoveryPromptSha256": "abe0a93e1643a1fedbcdb43d7536b1edeff129def96380f8edf6662432a5166e",
+  "compositionPromptSha256": "c0578d9ed869d633b9edc831ea86e055974690e634c3985d9921bd42627f6b0e",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Prolog",
+    "Haskell",
+    "Ada"
+  ],
+  "sketchMechanisms": [
+    "Negation as failure: `\\+ goal` succeeds when the program cannot prove the goal.",
+    "Lazy evaluation allows an infinite self-referential value, while only the demanded part is evaluated.",
+    "A constrained subtype enforces its range at elaboration, raising `Constraint_Error` for a value outside it."
+  ]
+}
