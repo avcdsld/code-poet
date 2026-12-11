@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-11",
+  "timestamp": "2026-12-11T16-29-06",
+  "seed": "8cf7e84e772af381",
+  "exceptionDay": false,
+  "language": "SQL",
+  "extension": "sql",
+  "lines": 5,
+  "poemFile": "20261211-06f9fdf.sql",
+  "poemSha256": "06f9fdf06c493139148c15456342335b8974ce2411cc8333e5c84b9061678e9f",
+  "discoveryPromptSha256": "5a1354492ac3797141a1e719f2a6097288f47715a7a2170f4d51251ab45186d9",
+  "compositionPromptSha256": "1f08e76b16bad93dbddb6fdc553a0da8aa15404f0b02cd7c1d18c45130c8e23b",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Haskell",
+    "SQL",
+    "Go"
+  ],
+  "sketchMechanisms": [
+    "A recursively defined bottom value can be given any type, and laziness delays the divergence until the value is demanded.",
+    "NULL participates in three-valued logic, so even x = x evaluates to UNKNOWN rather than TRUE when x is NULL.",
+    "Receiving from a closed channel returns the element type's zero value together with ok = false."
+  ]
+}

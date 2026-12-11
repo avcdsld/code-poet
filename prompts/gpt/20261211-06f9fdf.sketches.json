@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "A recursively defined bottom value can be given any type, and laziness delays the divergence until the value is demanded.",
+      "resonance": "An absence can promise to become anything, but only while no one asks it to arrive.",
+      "draft": "loss :: a\nloss = loss"
+    },
+    {
+      "language": "SQL",
+      "mechanism": "NULL participates in three-valued logic, so even x = x evaluates to UNKNOWN rather than TRUE when x is NULL.",
+      "resonance": "What is missing cannot even prove it is itself.",
+      "draft": "CREATE TABLE self (x INTEGER);\nINSERT INTO self VALUES (NULL);\nSELECT * FROM self WHERE x = x;"
+    },
+    {
+      "language": "Go",
+      "mechanism": "Receiving from a closed channel returns the element type's zero value together with ok = false.",
+      "resonance": "After the ending, the language still hands back an emptiness and a small truth that it is over.",
+      "draft": "package main\nfunc main() {\n    c := make(chan int)\n    close(c)\n    _, ok := <-c\n    _ = ok\n}"
+    }
+  ]
+}

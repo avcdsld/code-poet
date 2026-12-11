@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-11",
+  "timestamp": "2026-12-11T16-29-36",
+  "seed": "8cf7e84e772af381",
+  "exceptionDay": false,
+  "language": "Swift",
+  "extension": "swift",
+  "lines": 12,
+  "poemFile": "20261211-77ee2cc.swift",
+  "poemSha256": "77ee2ccfc6ad433c74a12304dae4ba58ccbb7fe025ab91a0a9e545355500d5c3",
+  "discoveryPromptSha256": "8c4bbf84812334640f0791c142d0465c96c27ea5286522b08a8317bdc35486d2",
+  "compositionPromptSha256": "4e5b34189ed0ba4d2733ab1482a02197d2ea2998cf11220692959491ee6341a2",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Rust",
+    "Swift",
+    "TypeScript"
+  ],
+  "sketchMechanisms": [
+    "Borrowing rules prevent simultaneous mutable access — you cannot hold two mutable references to the same value",
+    "Weak references automatically become nil when the object they point to is deallocated — they cannot keep something alive",
+    "The 'never' return type indicates a function that cannot successfully complete — it either throws or runs forever"
+  ]
+}

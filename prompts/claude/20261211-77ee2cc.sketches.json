@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Borrowing rules prevent simultaneous mutable access — you cannot hold two mutable references to the same value",
+      "resonance": "Two people trying to change each other at the same time is something the compiler will never allow.",
+      "draft": "fn relationship(us: &mut Heart) {\n    let you = &mut *us;\n    let me = &mut *us; // error[E0499]: cannot borrow `*us`\n                        // as mutable more than once at a time\n}"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "Weak references automatically become nil when the object they point to is deallocated — they cannot keep something alive",
+      "resonance": "Holding someone weakly means you remember them right up until they disappear, and then you hold nothing.",
+      "draft": "class Someone {\n    var name: Int\n    init(_ n: Int) { name = n }\n}\nvar them: Someone? = Someone(1)\nweak var memory = them\nthem = nil\n// memory is now nil"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type indicates a function that cannot successfully complete — it either throws or runs forever",
+      "resonance": "A promise that returns never is the only honest kind: it admits from the start it will not come back.",
+      "draft": "function wait_for_you(): never {\n    while (true) {}\n}\n\nconst answer: never = wait_for_you();"
+    }
+  ]
+}
