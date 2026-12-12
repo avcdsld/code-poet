@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "Lazy evaluation permits an infinite self-referential list to be defined, and only the demanded prefix is evaluated.",
+      "resonance": "The endless thing is real, but the day survives by asking for only one piece of it.",
+      "draft": "memory = 0 : memory\n\nneed 0 _ = []\nneed n (x:xs) = x : need (n - 1) xs\n\ntoday = need 1 memory"
+    },
+    {
+      "language": "C",
+      "mechanism": "A local variable declared static has program-long storage duration and preserves its value across calls.",
+      "resonance": "What should have disappeared when the function returned remains inside it, incrementing each time it is revisited.",
+      "draft": "int wound(void) {\n    static int scar;\n    return ++scar;\n}\n\nint day(void) {\n    return wound();\n}"
+    },
+    {
+      "language": "Go",
+      "mechanism": "Receiving from a nil channel blocks forever because no sender can ever rendezvous on it.",
+      "resonance": "The program waits with perfect grammar for an answer whose path was never made.",
+      "draft": "package main\n\nfunc main() {\n    var answer chan struct{}\n    <-answer\n}"
+    }
+  ]
+}

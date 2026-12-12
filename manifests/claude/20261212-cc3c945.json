@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-12",
+  "timestamp": "2026-12-12T16-26-53",
+  "seed": "1fa2d30b1dd63a63",
+  "exceptionDay": false,
+  "language": "Python",
+  "extension": "py",
+  "lines": 13,
+  "poemFile": "20261212-cc3c945.py",
+  "poemSha256": "cc3c9452823cb4bd4311f3f5bcafed503d346f1dd9d4ba95ccb8a4475a8fad0a",
+  "discoveryPromptSha256": "ec9fd209fbabd8b1d275300cf75cd83577f168b8c4453ecef4ed8d58903cacde",
+  "compositionPromptSha256": "44f84cc02aa435a7bc305d701f64c8c2a234d0002a26c1451e7abeea80dea830",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Rust",
+    "TypeScript",
+    "Python"
+  ],
+  "sketchMechanisms": [
+    "Ownership transfer (move semantics) — once a value is moved to another binding, the original can no longer use it",
+    "The 'never' return type — a function typed as returning 'never' is one that cannot possibly return normally",
+    "Weak references — a weakref allows you to reference an object without preventing its garbage collection, so the referent may vanish at any time"
+  ]
+}

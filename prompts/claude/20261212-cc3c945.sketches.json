@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership transfer (move semantics) — once a value is moved to another binding, the original can no longer use it",
+      "resonance": "Giving yourself to someone means you can no longer access who you were before.",
+      "draft": "fn main() {\n    let me = String::from(\"\");\n    let yours = me;\n    // let _ = me;\n    // error[E0382]: borrow of moved value\n}"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type — a function typed as returning 'never' is one that cannot possibly return normally",
+      "resonance": "A promise to wait forever is the one promise the type system can actually enforce.",
+      "draft": "function wait_for_you(): never {\n    for (;;) {}\n}"
+    },
+    {
+      "language": "Python",
+      "mechanism": "Weak references — a weakref allows you to reference an object without preventing its garbage collection, so the referent may vanish at any time",
+      "resonance": "Some bonds cannot keep the ones they hold from disappearing.",
+      "draft": "import weakref\n\nclass you:\n    pass\n\nheld = you()\nmemory = weakref.ref(held)\ndel held\nprint(memory())  # None"
+    }
+  ]
+}
