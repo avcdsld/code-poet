@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Borrowing rules prevent simultaneous mutable access — you cannot hold a mutable reference while another reference exists, enforcing that closeness requires letting go of control.",
+      "resonance": "To truly let someone change you, you must relinquish every other grip you have on them.",
+      "draft": "fn intimacy() {\n    let mut heart = true;\n    let seen = &heart;\n    // let held = &mut heart;\n    // ^ cannot borrow `heart` as mutable\n    //   because it is also borrowed as immutable\n    drop(seen);\n    let held = &mut heart;\n    heart = false;\n}"
+    },
+    {
+      "language": "Java",
+      "mechanism": "A finally block executes whether or not an exception is thrown, whether the try succeeds or fails — it is the code that always runs regardless of outcome.",
+      "resonance": "Some things you carry with you no matter how the story ends.",
+      "draft": "class Aftermath {\n    public static void main(String[] args) {\n        try {\n            return;\n        } finally {\n            System.exit(0);\n        }\n    }\n}"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type indicates a function that cannot produce a value — it either throws or loops forever, existing only as an unreachable promise.",
+      "resonance": "Some futures are defined precisely by the fact that they can never arrive.",
+      "draft": "function tomorrow(): never {\n    while (true) {\n        tomorrow();\n    }\n}\n\nconst today: never = tomorrow();"
+    }
+  ]
+}

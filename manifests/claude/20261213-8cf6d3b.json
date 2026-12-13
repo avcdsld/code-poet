@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-13",
+  "timestamp": "2026-12-13T14-51-50",
+  "seed": "6912fdaf4e7e40d6",
+  "exceptionDay": false,
+  "language": "Rust",
+  "extension": "rs",
+  "lines": 17,
+  "poemFile": "20261213-8cf6d3b.rs",
+  "poemSha256": "8cf6d3b86e1ea29ef1342f51eaf5724863fa5d17d0bf877cdcc8a4597bda4da2",
+  "discoveryPromptSha256": "0adecbf58d8ee620f19b6a28adc4a84650126ce5c712b227ad5c88146a1bceab",
+  "compositionPromptSha256": "a3e2972ae19539e203cf4748edc392eb20672efd9f2c19c7cfe041cd4e10152a",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Rust",
+    "Java",
+    "TypeScript"
+  ],
+  "sketchMechanisms": [
+    "Borrowing rules prevent simultaneous mutable access — you cannot hold a mutable reference while another reference exists, enforcing that closeness requires letting go of control.",
+    "A finally block executes whether or not an exception is thrown, whether the try succeeds or fails — it is the code that always runs regardless of outcome.",
+    "The 'never' return type indicates a function that cannot produce a value — it either throws or loops forever, existing only as an unreachable promise."
+  ]
+}

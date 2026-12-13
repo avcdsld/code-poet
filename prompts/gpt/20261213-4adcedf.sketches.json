@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "Non-strict evaluation permits a binding to bottom to exist as long as it is never demanded.",
+      "resonance": "What would destroy the program remains survivable while no one asks for it.",
+      "draft": "module Main where\n\nunasked :: a\nunasked = undefined\n\nmain = pure ()"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "The pin operator matches against an existing binding instead of rebinding it, raising a MatchError on difference.",
+      "resonance": "A vow held in place cannot be quietly rewritten.",
+      "draft": "vow = 1\n^vow = 2"
+    },
+    {
+      "language": "Go",
+      "mechanism": "An interface value is nil only when both its dynamic type and dynamic value are nil; a nil pointer inside an interface is not nil.",
+      "resonance": "Even absence becomes present once it has been given a shape.",
+      "draft": "package main\n\ntype T struct{}\nfunc main() {\n    var p *T = nil\n    var x any = p\n    if x != nil { panic(0) }\n}"
+    }
+  ]
+}

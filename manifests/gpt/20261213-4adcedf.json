@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-13",
+  "timestamp": "2026-12-13T14-51-15",
+  "seed": "6912fdaf4e7e40d6",
+  "exceptionDay": false,
+  "language": "Go",
+  "extension": "go",
+  "lines": 12,
+  "poemFile": "20261213-4adcedf.go",
+  "poemSha256": "4adcedf327d1f18f637c3ec1fa0c892c106d6f49fc7393f01f303c91bd562a3c",
+  "discoveryPromptSha256": "19b8a0801caab47a59380e9f967b81c1ecaa1428747de5a346bb07223006d386",
+  "compositionPromptSha256": "ac5335481e165dfbe9b81e72fa6820d1eb4263c2b73c2e147d025193adfb8bad",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Haskell",
+    "Elixir",
+    "Go"
+  ],
+  "sketchMechanisms": [
+    "Non-strict evaluation permits a binding to bottom to exist as long as it is never demanded.",
+    "The pin operator matches against an existing binding instead of rebinding it, raising a MatchError on difference.",
+    "An interface value is nil only when both its dynamic type and dynamic value are nil; a nil pointer inside an interface is not nil."
+  ]
+}
