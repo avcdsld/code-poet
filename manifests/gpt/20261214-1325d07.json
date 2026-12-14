@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-14",
+  "timestamp": "2026-12-14T14-28-04",
+  "seed": "490ac63d84eae16b",
+  "exceptionDay": false,
+  "language": "OCaml",
+  "extension": "ml",
+  "lines": 5,
+  "poemFile": "20261214-1325d07.ml",
+  "poemSha256": "1325d075d9290e030959477c39e95888c784670bf39e8c8fbf13a6ea39f121ce",
+  "discoveryPromptSha256": "c9d33960ca8a00036ce239edfe63c0a076beefb4251ad1b9094965c3e15b296f",
+  "compositionPromptSha256": "ef9aaff3681d8cec3ea2b5312b3b9c0f8e13d3c85d4865d83271556f33d405c3",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Haskell",
+    "Erlang",
+    "OCaml"
+  ],
+  "sketchMechanisms": [
+    "Non-strict evaluation: an expression such as undefined can be passed to a function and never evaluated if the function does not need it.",
+    "Selective receive scans the mailbox for a matching pattern and leaves nonmatching messages waiting while the process blocks.",
+    "An empty variant type has no constructors, and a refutation case type-checks only because no value of that type can exist."
+  ]
+}

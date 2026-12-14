@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-14",
+  "timestamp": "2026-12-14T14-28-35",
+  "seed": "490ac63d84eae16b",
+  "exceptionDay": false,
+  "language": "Java",
+  "extension": "java",
+  "lines": 19,
+  "poemFile": "20261214-82b7060.java",
+  "poemSha256": "82b70604df88c99171224818ac1cd85fc99b93dcb062c6fc3935453ef39afec4",
+  "discoveryPromptSha256": "dd9a8c859d2905f2ffecf519da3fe800dd7e243910caf7f75eba4b45d2bb362c",
+  "compositionPromptSha256": "30a4561beb354ce0523b5457b23d6ee9941473e55a5199b636310457ffa689f2",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "TypeScript",
+    "Java",
+    "Elm"
+  ],
+  "sketchMechanisms": [
+    "The 'never' return type, which indicates a function that can never complete — combined with a recursive call that endlessly searches",
+    "The 'finally' block executes regardless of whether the try block succeeds or throws — it runs no matter what happened before it",
+    "In Elm, all values are immutable and all functions are pure — there is no way to mutate state. A 'past' value, once defined, can never be changed."
+  ]
+}

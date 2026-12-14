@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "Non-strict evaluation: an expression such as undefined can be passed to a function and never evaluated if the function does not need it.",
+      "resonance": "Some ruin can be present in the program and still not happen, so long as no one asks for it.",
+      "draft": "main :: IO ()\nmain = print (const () undefined)"
+    },
+    {
+      "language": "Erlang",
+      "mechanism": "Selective receive scans the mailbox for a matching pattern and leaves nonmatching messages waiting while the process blocks.",
+      "resonance": "What was sent can remain forever unreceived because it was not the form the listener was prepared to accept.",
+      "draft": "-module(m).\n-export([f/0]).\nf() ->\n  self() ! 0,\n  receive\n    1 -> 1\n  end."
+    },
+    {
+      "language": "OCaml",
+      "mechanism": "An empty variant type has no constructors, and a refutation case type-checks only because no value of that type can exist.",
+      "resonance": "The function answers by proving that no one can ever arrive to be answered.",
+      "draft": "type nobody = |\nlet answer (x : nobody) = match x with _ -> ."
+    }
+  ]
+}
