@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-15",
+  "timestamp": "2026-12-15T20-53-29",
+  "seed": "ed1c35150a3a580a",
+  "exceptionDay": false,
+  "language": "Scala",
+  "extension": "scala",
+  "lines": 12,
+  "poemFile": "20261215-12ab828.scala",
+  "poemSha256": "12ab828dd0c068d9b04b3cfe05b71d274f81d57fad2b48f62f41dfe61178c31d",
+  "discoveryPromptSha256": "2c8289eda6c5d099d9bfd3582eac0e786dfba4c0e6ec3513ce4e9a302d3daafe",
+  "compositionPromptSha256": "ded2648ac50f482d1eeba4a6f443645c419d387faea7a78844174a669d161f37",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "TypeScript",
+    "Scala",
+    "SQL"
+  ],
+  "sketchMechanisms": [
+    "TypeScript's 'never' return type indicates a function that can never successfully return — it must throw or loop forever",
+    "Scala's sealed trait with pattern matching exhaustiveness — when all cases are covered, the compiler is satisfied, but the meaning of completeness is hollow",
+    "A LEFT JOIN where the right table has no matching row returns NULL — the query structurally preserves the absence"
+  ]
+}

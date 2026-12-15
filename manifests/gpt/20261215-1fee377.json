@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-15",
+  "timestamp": "2026-12-15T20-52-51",
+  "seed": "ed1c35150a3a580a",
+  "exceptionDay": false,
+  "language": "Ada",
+  "extension": "adb",
+  "lines": 7,
+  "poemFile": "20261215-1fee377.adb",
+  "poemSha256": "1fee3770c0a31a7357420000e7be2e62ba7334b8a780079b2c5cf009725facb1",
+  "discoveryPromptSha256": "5b8b61713ea049208f595e049c6172a3475f91c48f43c67a67826f6c09de763a",
+  "compositionPromptSha256": "e912553afacb96912be16fac2a7157beb71855f59e68b1c08e5c205c8bf0cd77",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "Ada"
+  ],
+  "sketchMechanisms": [
+    "Ownership move semantics: passing a non-Copy value to a function transfers ownership, and any later use is a compile-time error.",
+    "Non-strict evaluation: a recursively defined bottom value may exist harmlessly if it is never demanded.",
+    "Subtype range constraints are enforced, so assigning a value outside the declared range raises Constraint_Error."
+  ]
+}

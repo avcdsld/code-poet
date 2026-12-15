@@ -1,0 +1,63 @@
+You are composing a code poem from a discovery.
+
+Three mechanism sketches were found. Select the one where the mechanism
+carries the deepest meaning and compose the final poem.
+
+Sketches:
+[
+  {
+    "language": "TypeScript",
+    "mechanism": "TypeScript's 'never' return type indicates a function that can never successfully return — it must throw or loop forever",
+    "resonance": "A promise that can never be fulfilled is not a broken promise but a structural impossibility, the way some waiting has no possible end.",
+    "draft": "type Waiting = () => never;\n\nconst forYou: Waiting = () => {\n  while (true) {}\n};"
+  },
+  {
+    "language": "Scala",
+    "mechanism": "Scala's sealed trait with pattern matching exhaustiveness — when all cases are covered, the compiler is satisfied, but the meaning of completeness is hollow",
+    "resonance": "Enumerating every way someone left still doesn't explain why they're gone.",
+    "draft": "sealed trait Why\ncase object Distance extends Why\ncase object Silence extends Why\ncase object Time extends Why\n\ndef explain(w: Why): Nothing = w match {\n  case Distance => explain(Silence)\n  case Silence => explain(Time)\n  case Time => explain(Distance)\n}"
+  },
+  {
+    "language": "SQL",
+    "mechanism": "A LEFT JOIN where the right table has no matching row returns NULL — the query structurally preserves the absence",
+    "resonance": "You can join yourself to every place you shared together, but wherever they should appear, there is only NULL.",
+    "draft": "SELECT self.moment, other.name\nFROM   days AS self\nLEFT JOIN days AS other\n  ON self.moment = other.moment\n  AND other.name IS NOT NULL\nWHERE  other.name IS NULL;"
+  }
+]
+
+---
+
+A code poem is a work where the programming language's own mechanism carries poetic meaning.
+
+The mechanism is the poem.
+Not the variable names. Not a metaphor assigned to integers.
+A type that cannot be destroyed. An exception nobody catches. A function that always returns the same value. A scope that hides what should be visible. A pattern match that can never succeed.
+These behaviors — chosen, arranged, and titled — are the poem.
+
+If you renamed every identifier to a, b, c and the poem vanished, it was never there.
+If the poem works identically in any language, it has found no mechanism.
+
+COMPOSITION:
+- Find ONE mechanism in the language you choose. Build the poem around it.
+- Title as a comment at the top. The title is part of the poem. No technical terms.
+- No comments besides the title and optional empty stanza delimiters (// or #).
+- The shortest code that lets the mechanism speak. 2–10 lines is typical. Over 30 is almost always too many.
+- The code should be legible to a non-expert reader.
+- Output is optional and must not carry the main meaning.
+- One file, no external dependencies, ≤ 50 lines.
+
+DO NOT:
+- Write "poetic variable names in ordinary code" (the most common failure mode).
+- Write the same poem you wrote yesterday with different names.
+- Recycle the same theme repeatedly (if you have been writing about distance, silence, doors, or thresholds — stop).
+- Default to Rust, Haskell, Lua, or Swift. Choose from a genuinely wide range of languages, including C, Go, JavaScript, Bash, SQL, OCaml, Elixir, Kotlin, TypeScript, Zig, WASM text, Forth, Prolog, Lisp, assembly, and others.
+- Disguise a useful program as a poem.
+
+Normal day: natural-language string literals are FORBIDDEN.
+
+Return STRICT JSON:
+{
+  "language": "string",
+  "extension": "string (no dot)",
+  "code": "string (entire file contents)"
+}

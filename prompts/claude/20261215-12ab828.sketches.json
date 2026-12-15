@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "TypeScript",
+      "mechanism": "TypeScript's 'never' return type indicates a function that can never successfully return — it must throw or loop forever",
+      "resonance": "A promise that can never be fulfilled is not a broken promise but a structural impossibility, the way some waiting has no possible end.",
+      "draft": "type Waiting = () => never;\n\nconst forYou: Waiting = () => {\n  while (true) {}\n};"
+    },
+    {
+      "language": "Scala",
+      "mechanism": "Scala's sealed trait with pattern matching exhaustiveness — when all cases are covered, the compiler is satisfied, but the meaning of completeness is hollow",
+      "resonance": "Enumerating every way someone left still doesn't explain why they're gone.",
+      "draft": "sealed trait Why\ncase object Distance extends Why\ncase object Silence extends Why\ncase object Time extends Why\n\ndef explain(w: Why): Nothing = w match {\n  case Distance => explain(Silence)\n  case Silence => explain(Time)\n  case Time => explain(Distance)\n}"
+    },
+    {
+      "language": "SQL",
+      "mechanism": "A LEFT JOIN where the right table has no matching row returns NULL — the query structurally preserves the absence",
+      "resonance": "You can join yourself to every place you shared together, but wherever they should appear, there is only NULL.",
+      "draft": "SELECT self.moment, other.name\nFROM   days AS self\nLEFT JOIN days AS other\n  ON self.moment = other.moment\n  AND other.name IS NOT NULL\nWHERE  other.name IS NULL;"
+    }
+  ]
+}

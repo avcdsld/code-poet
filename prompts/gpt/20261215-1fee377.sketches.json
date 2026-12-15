@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership move semantics: passing a non-Copy value to a function transfers ownership, and any later use is a compile-time error.",
+      "resonance": "What is truly given cannot be kept as if it were still yours.",
+      "draft": "struct Heart;\n\nfn give(heart: Heart) {}\n\nfn main() {\n    let heart = Heart;\n    give(heart);\n    heart;\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Non-strict evaluation: a recursively defined bottom value may exist harmlessly if it is never demanded.",
+      "resonance": "Some abysses do not open unless we ask them to answer.",
+      "draft": "absence :: a\nabsence = absence\n\nmain :: IO ()\nmain = pure ()"
+    },
+    {
+      "language": "Ada",
+      "mechanism": "Subtype range constraints are enforced, so assigning a value outside the declared range raises Constraint_Error.",
+      "resonance": "A boundary can be part of the body, not merely a rule around it.",
+      "draft": "procedure Boundary is\n   subtype Breath is Integer range 1 .. 1;\n   Last : Breath := 1;\nbegin\n   Last := Last + 1;\nend Boundary;"
+    }
+  ]
+}
