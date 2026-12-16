@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Kotlin",
+      "mechanism": "The `object` declaration creates a singleton — exactly one instance, forever alone, impossible to duplicate",
+      "resonance": "Declaring yourself as a singleton means there will never be another like you, and you will never have company of your own kind.",
+      "draft": "object Me {\n    val here = true\n    fun find(): Me = this\n}"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The `never` return type indicates a function that can never successfully return — combined with a recursive call, it creates a promise that structurally cannot be kept",
+      "resonance": "A function that promises to return 'someday' but whose type signature confesses it never will — the compiler itself knows the waiting is permanent.",
+      "draft": "function someday(): never {\n    return someday();\n}"
+    },
+    {
+      "language": "C",
+      "mechanism": "A `static` variable inside a function persists across calls — it remembers even when the function's scope has ended and everything else is gone",
+      "resonance": "Long after each encounter ends and the stack unwinds, something remains — a value that refuses to forget between visits.",
+      "draft": "void meet() {\n    static int kept = 1;\n    int lost = 1;\n    kept++;\n    lost++;\n}"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-17",
+  "timestamp": "2026-12-17T07-31-18",
+  "seed": "34486566e87efd93",
+  "exceptionDay": false,
+  "language": "TypeScript",
+  "extension": "ts",
+  "lines": 5,
+  "poemFile": "20261217-95f007d.ts",
+  "poemSha256": "95f007d254abc8dfd8d65b88ce108005879dcadea2e5b9795d2d9ef157e04b8a",
+  "discoveryPromptSha256": "7ac1ffc51c02a1dcf207dcb6c7e8ca7190ac59d961a18873696793da66978665",
+  "compositionPromptSha256": "b9bb6decffdf771c063293a8b2c867fd369dca0f2a1619d5f6cd8e59e5dc4e81",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Kotlin",
+    "TypeScript",
+    "C"
+  ],
+  "sketchMechanisms": [
+    "The `object` declaration creates a singleton — exactly one instance, forever alone, impossible to duplicate",
+    "The `never` return type indicates a function that can never successfully return — combined with a recursive call, it creates a promise that structurally cannot be kept",
+    "A `static` variable inside a function persists across calls — it remembers even when the function's scope has ended and everything else is gone"
+  ]
+}

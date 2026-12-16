@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-17",
+  "timestamp": "2026-12-17T07-30-47",
+  "seed": "34486566e87efd93",
+  "exceptionDay": false,
+  "language": "Rust",
+  "extension": "rs",
+  "lines": 11,
+  "poemFile": "20261217-57b9cf8.rs",
+  "poemSha256": "57b9cf85b2f787a38cd2e065e05efb21c3ef81d901387e0e013aeb157c004c94",
+  "discoveryPromptSha256": "c5aa7f06ce31a0200137011f64d9aaab2e9d4553c2262c9ee01764c2ff9253ca",
+  "compositionPromptSha256": "c290949670aa07670fdeeecc4c7692dd395f9de5b08202f7335b49b35a8933d2",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "JavaScript",
+    "Erlang"
+  ],
+  "sketchMechanisms": [
+    "Ownership move semantics: passing a non-Copy value by value transfers ownership, and any later use of the moved binding is rejected at compile time.",
+    "The temporal dead zone for let bindings: a name is in scope before its declaration but cannot be accessed until initialization.",
+    "A receive expression with only an after infinity timeout waits forever, because the timeout branch can never fire."
+  ]
+}

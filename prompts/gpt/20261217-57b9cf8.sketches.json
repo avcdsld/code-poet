@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership move semantics: passing a non-Copy value by value transfers ownership, and any later use of the moved binding is rejected at compile time.",
+      "resonance": "What has truly been given away cannot be given again, even if its name remains in the room.",
+      "draft": "struct Heart;\n\nfn give(heart: Heart) { let _ = heart; }\n\nfn main() {\n    let heart = Heart;\n    give(heart);\n    give(heart);\n}"
+    },
+    {
+      "language": "JavaScript",
+      "mechanism": "The temporal dead zone for let bindings: a name is in scope before its declaration but cannot be accessed until initialization.",
+      "resonance": "Someone can already belong to the block and still be unreachable until the moment they are declared.",
+      "draft": "{\n  console.log(you);\n  let you;\n}"
+    },
+    {
+      "language": "Erlang",
+      "mechanism": "A receive expression with only an after infinity timeout waits forever, because the timeout branch can never fire.",
+      "resonance": "Even the escape clause is written, but time itself refuses to make it arrive.",
+      "draft": "wait() ->\n    receive\n    after infinity -> ok\n    end."
+    }
+  ]
+}
