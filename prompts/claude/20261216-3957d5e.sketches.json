@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type indicates a function that can never successfully return — it must throw or loop forever.",
+      "resonance": "A promise to wait forever is not a bug but a declaration: some commitments have no exit.",
+      "draft": "function waiting(): never {\n  while (true) {\n    // still here\n  }\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "The 'fix' combinator finds the fixed point of a function — it feeds the output back into the input, creating self-reference through recursion.",
+      "resonance": "Grief is a fixed point: the feeling that, when fed back into itself, produces only more of itself.",
+      "draft": "import Data.Function (fix)\n\ngrief :: a -> a\ngrief = fix grief"
+    },
+    {
+      "language": "Erlang",
+      "mechanism": "In Erlang, a process can link to another process so that when one dies, the other receives the death signal and dies too — unless it traps exits.",
+      "resonance": "Two lives bound so that neither can survive the other's ending, unless one chooses to carry the loss instead.",
+      "draft": "-module(bond).\n-export([together/0]).\n\ntogether() ->\n  Pid = spawn(fun() -> receive after infinity -> ok end end),\n  link(Pid),\n  exit(Pid, farewell)."
+    }
+  ]
+}

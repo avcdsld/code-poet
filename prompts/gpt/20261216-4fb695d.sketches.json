@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership move semantics: passing a non-Copy value transfers ownership, and any later use of the old binding is a compile-time error.",
+      "resonance": "What has been given away cannot be truthfully held again.",
+      "draft": "struct Heart;\nfn take(_: Heart) {}\nfn main() {\n    let heart = Heart;\n    take(heart);\n    let _after = heart;\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Non-strict evaluation: a bottom value such as undefined may exist inside a structure without being evaluated if no demanded result needs it.",
+      "resonance": "An unbearable thing can remain beside a life, real but unforced.",
+      "draft": "wound = undefined\nlife = fst ((), wound)\nmain = print life"
+    },
+    {
+      "language": "Ruby",
+      "mechanism": "Object freezing: freeze makes an object immutable, and attempts to mutate it raise FrozenError.",
+      "resonance": "A vow preserves even emptiness by refusing every addition.",
+      "draft": "vow = [].freeze\nvow << nil"
+    }
+  ]
+}

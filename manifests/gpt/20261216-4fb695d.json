@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-16",
+  "timestamp": "2026-12-16T16-17-51",
+  "seed": "bf2fa8c8ab18f173",
+  "exceptionDay": false,
+  "language": "Haskell",
+  "extension": "hs",
+  "lines": 4,
+  "poemFile": "20261216-4fb695d.hs",
+  "poemSha256": "4fb695db3917b7abb17bbfe3bc762e1b13be4e2669a84592a90ba81b5762f5ee",
+  "discoveryPromptSha256": "37b90035a2b5c08b826e1ccf19757f63ccab9d83792d854bb8cf57ad9d765117",
+  "compositionPromptSha256": "27b04509748bd17989bc3fbe3e25221bc78c74e8e47c075a618f8cdd6673b27f",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "Ruby"
+  ],
+  "sketchMechanisms": [
+    "Ownership move semantics: passing a non-Copy value transfers ownership, and any later use of the old binding is a compile-time error.",
+    "Non-strict evaluation: a bottom value such as undefined may exist inside a structure without being evaluated if no demanded result needs it.",
+    "Object freezing: freeze makes an object immutable, and attempts to mutate it raise FrozenError."
+  ]
+}

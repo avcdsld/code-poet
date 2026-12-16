@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-16",
+  "timestamp": "2026-12-16T16-18-21",
+  "seed": "bf2fa8c8ab18f173",
+  "exceptionDay": false,
+  "language": "Erlang",
+  "extension": "erl",
+  "lines": 9,
+  "poemFile": "20261216-3957d5e.erl",
+  "poemSha256": "3957d5e28d59c2d0c92a1810b7843d587a4cd990ec38ac1cd7fbcd14e10b8d80",
+  "discoveryPromptSha256": "1d3a51612416843caf095b494db8d8e21f1589a75e203e261c4900abc423ffe3",
+  "compositionPromptSha256": "3b264bebeecfcdc543ad143339d14ae9167e7e518128b3e80ed67a9c0ee8b169",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "TypeScript",
+    "Haskell",
+    "Erlang"
+  ],
+  "sketchMechanisms": [
+    "The 'never' return type indicates a function that can never successfully return — it must throw or loop forever.",
+    "The 'fix' combinator finds the fixed point of a function — it feeds the output back into the input, creating self-reference through recursion.",
+    "In Erlang, a process can link to another process so that when one dies, the other receives the death signal and dies too — unless it traps exits."
+  ]
+}
