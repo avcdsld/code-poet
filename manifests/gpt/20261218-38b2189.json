@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-18",
+  "timestamp": "2026-12-18T04-34-24",
+  "seed": "952a36392a498b42",
+  "exceptionDay": false,
+  "language": "Erlang",
+  "extension": "erl",
+  "lines": 8,
+  "poemFile": "20261218-38b2189.erl",
+  "poemSha256": "38b2189a53489055aa70d0d8ab58353e5af43e68311f9651f2ec74351a5d66cd",
+  "discoveryPromptSha256": "3513813bb1717ebee8cd99a218acfd9200fb9bf951c81c88e33388f3e5f7415b",
+  "compositionPromptSha256": "0a8e6e356f158a83ddfd59b61cda25b1eb259a27e7867656e8085b05c3780de8",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "JavaScript",
+    "Kotlin",
+    "Erlang"
+  ],
+  "sketchMechanisms": [
+    "IEEE-754 NaN comparison semantics: NaN is the only value for which x !== x is true.",
+    "The Nothing type has no values and is a subtype of every type, so an expression that never returns can stand where any future was expected.",
+    "Linked processes propagate abnormal exits; with spawn_link, one process’s death signal can bring down the other."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "JavaScript",
+      "mechanism": "IEEE-754 NaN comparison semantics: NaN is the only value for which x !== x is true.",
+      "resonance": "A self can be so wounded by computation that even identity refuses to recognize it.",
+      "draft": "const self = NaN;\n\nif (self !== self) {\n  throw self;\n}"
+    },
+    {
+      "language": "Kotlin",
+      "mechanism": "The Nothing type has no values and is a subtype of every type, so an expression that never returns can stand where any future was expected.",
+      "resonance": "What never arrives can promise to become anything because it never has to become at all.",
+      "draft": "fun remain(): Nothing = remain()\n\nval tomorrow: Int = remain()"
+    },
+    {
+      "language": "Erlang",
+      "mechanism": "Linked processes propagate abnormal exits; with spawn_link, one process’s death signal can bring down the other.",
+      "resonance": "A bond is not a reference but a shared vulnerability.",
+      "draft": "-module(tether).\n-export([start/0, wait/0]).\n\nstart() -> spawn_link(fun wait/0), exit(self(), kill).\n\nwait() -> receive after infinity -> ok end."
+    }
+  ]
+}

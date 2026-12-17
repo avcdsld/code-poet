@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Kotlin",
+      "mechanism": "The `object` declaration creates a singleton — exactly one instance, forever alone, that cannot be instantiated again or cloned.",
+      "resonance": "Declaring something as an object ensures it will always be the only one of its kind — uniqueness enforced as loneliness.",
+      "draft": "object You {\n    val irreplaceable = true\n    fun find(): You = this\n}"
+    },
+    {
+      "language": "SQL",
+      "mechanism": "A LEFT JOIN where the right side is always NULL — the WHERE clause filters for absence, a pattern called an anti-join that finds rows with no match.",
+      "resonance": "The query searches not for connection but for proof of its absence — it only returns what was left behind.",
+      "draft": "SELECT me.*\nFROM   moments me\nLEFT JOIN you\n  ON me.time = you.time\nWHERE  you.time IS NULL;"
+    },
+    {
+      "language": "Lua",
+      "mechanism": "In Lua, accessing any undefined variable or table field silently returns `nil` — it never raises an error, it simply gives you nothing without complaint.",
+      "resonance": "You can keep reaching for something that was never there, and the language will never tell you to stop — it just quietly hands you emptiness each time.",
+      "draft": "someone = {}\n\nreturn\n  someone.warmth,\n  someone.voice,\n  someone.stay"
+    }
+  ]
+}

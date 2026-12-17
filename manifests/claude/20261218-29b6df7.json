@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-18",
+  "timestamp": "2026-12-18T04-35-08",
+  "seed": "952a36392a498b42",
+  "exceptionDay": false,
+  "language": "Lua",
+  "extension": "lua",
+  "lines": 8,
+  "poemFile": "20261218-29b6df7.lua",
+  "poemSha256": "29b6df761cd590e69a6fa63b8297bf2fc90b950be2b17a6b787f33c9a7df7c97",
+  "discoveryPromptSha256": "8d4e8e741c9cc507b6444f0db56db2e00314096ae87b55d73f1155e95f77b964",
+  "compositionPromptSha256": "314f5cf8cfa4473f647e8b4f6192bf7dd5653594d088af563ba19113749a9ed8",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Kotlin",
+    "SQL",
+    "Lua"
+  ],
+  "sketchMechanisms": [
+    "The `object` declaration creates a singleton — exactly one instance, forever alone, that cannot be instantiated again or cloned.",
+    "A LEFT JOIN where the right side is always NULL — the WHERE clause filters for absence, a pattern called an anti-join that finds rows with no match.",
+    "In Lua, accessing any undefined variable or table field silently returns `nil` — it never raises an error, it simply gives you nothing without complaint."
+  ]
+}
