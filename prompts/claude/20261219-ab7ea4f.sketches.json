@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Kotlin",
+      "mechanism": "The `object` declaration creates a singleton — exactly one instance, forever alone, that can never be instantiated again.",
+      "resonance": "Declaring something as an object means it exists, but there will never be another like it — uniqueness as loneliness.",
+      "draft": "object You\n\nfun main() {\n    val held = You\n    val again = You\n    // held === again\n}"
+    },
+    {
+      "language": "Prolog",
+      "mechanism": "Prolog's unification and closed-world assumption: a query about something not in the knowledge base silently fails, returning false.",
+      "resonance": "You can define every way you tried to reach someone, but if they never appear in your world, every query about them simply fails.",
+      "draft": "reached(letter).\nreached(phone).\nreached(dream).\n\n% ?- reached(you).\n% false."
+    },
+    {
+      "language": "Rust",
+      "mechanism": "Rust's ownership and move semantics: after giving a value to someone else, the original binding is consumed and can no longer be used.",
+      "resonance": "Once you give yourself to something, you no longer have yourself — the compiler enforces that giving is losing.",
+      "draft": "struct Heart;\n\nfn give(h: Heart) -> Heart {\n    h\n}\n\nfn main() {\n    let mine = Heart;\n    let yours = give(mine);\n    // mine; // error: value used after move\n}"
+    }
+  ]
+}

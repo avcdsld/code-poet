@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "JavaScript",
+      "mechanism": "A let binding is in the temporal dead zone during its own initializer, so reading it before initialization raises a ReferenceError.",
+      "resonance": "A self that tries to found itself on itself disappears before it can begin.",
+      "draft": "let me = me;\nvoid me;"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "ARC zeroes weak references to nil when the referenced object has no remaining strong owners.",
+      "resonance": "What is held weakly cannot survive the leaving of what truly held it.",
+      "draft": "final class Memory {}\nweak var kept: Memory?\ndo {\n  let touch = Memory()\n  kept = touch\n}\nkept"
+    },
+    {
+      "language": "Scala",
+      "mechanism": "Nothing is the bottom type, assignable to every type because any expression of type Nothing never returns normally.",
+      "resonance": "Absence fits every shape precisely because it never arrives to contradict it.",
+      "draft": "object Loss {\n  def absence: Nothing = throw new Exception\n  val cup: Int = absence\n  val door: List[Int] = absence\n}"
+    }
+  ]
+}

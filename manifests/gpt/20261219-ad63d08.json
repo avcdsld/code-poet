@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-19",
+  "timestamp": "2026-12-19T04-33-27",
+  "seed": "cef87b81784d1b9a",
+  "exceptionDay": false,
+  "language": "Scala",
+  "extension": "scala",
+  "lines": 5,
+  "poemFile": "20261219-ad63d08.scala",
+  "poemSha256": "ad63d084d7d0e0b6df7c24dfe08577362eb5fb3ccfad30268706ed425da7e929",
+  "discoveryPromptSha256": "3463ea3e76ea118da4167cf4e1e90aaf54131b0693c6d9cb0868719cf7f39751",
+  "compositionPromptSha256": "e01260bc00ec6f768a5e9201bf8052a5bc1ea747987f2efd841cd3f65f275b2a",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "JavaScript",
+    "Swift",
+    "Scala"
+  ],
+  "sketchMechanisms": [
+    "A let binding is in the temporal dead zone during its own initializer, so reading it before initialization raises a ReferenceError.",
+    "ARC zeroes weak references to nil when the referenced object has no remaining strong owners.",
+    "Nothing is the bottom type, assignable to every type because any expression of type Nothing never returns normally."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-19",
+  "timestamp": "2026-12-19T04-33-58",
+  "seed": "cef87b81784d1b9a",
+  "exceptionDay": false,
+  "language": "Rust",
+  "extension": "rs",
+  "lines": 11,
+  "poemFile": "20261219-ab7ea4f.rs",
+  "poemSha256": "ab7ea4f3596520d49609780e3b800aa99058ab9e9ca0e03ce9c40b76553ba392",
+  "discoveryPromptSha256": "6f62f17daff9057ac8f89b5efbb807a7935ae98ee3db29ab03a53d6ac7bd169c",
+  "compositionPromptSha256": "15b1e598922e030b57360b2131b8f7eaa355e6800fa5539635431a2d35022ff8",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Kotlin",
+    "Prolog",
+    "Rust"
+  ],
+  "sketchMechanisms": [
+    "The `object` declaration creates a singleton — exactly one instance, forever alone, that can never be instantiated again.",
+    "Prolog's unification and closed-world assumption: a query about something not in the knowledge base silently fails, returning false.",
+    "Rust's ownership and move semantics: after giving a value to someone else, the original binding is consumed and can no longer be used."
+  ]
+}

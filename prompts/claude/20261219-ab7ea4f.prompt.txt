@@ -1,0 +1,63 @@
+You are composing a code poem from a discovery.
+
+Three mechanism sketches were found. Select the one where the mechanism
+carries the deepest meaning and compose the final poem.
+
+Sketches:
+[
+  {
+    "language": "Kotlin",
+    "mechanism": "The `object` declaration creates a singleton — exactly one instance, forever alone, that can never be instantiated again.",
+    "resonance": "Declaring something as an object means it exists, but there will never be another like it — uniqueness as loneliness.",
+    "draft": "object You\n\nfun main() {\n    val held = You\n    val again = You\n    // held === again\n}"
+  },
+  {
+    "language": "Prolog",
+    "mechanism": "Prolog's unification and closed-world assumption: a query about something not in the knowledge base silently fails, returning false.",
+    "resonance": "You can define every way you tried to reach someone, but if they never appear in your world, every query about them simply fails.",
+    "draft": "reached(letter).\nreached(phone).\nreached(dream).\n\n% ?- reached(you).\n% false."
+  },
+  {
+    "language": "Rust",
+    "mechanism": "Rust's ownership and move semantics: after giving a value to someone else, the original binding is consumed and can no longer be used.",
+    "resonance": "Once you give yourself to something, you no longer have yourself — the compiler enforces that giving is losing.",
+    "draft": "struct Heart;\n\nfn give(h: Heart) -> Heart {\n    h\n}\n\nfn main() {\n    let mine = Heart;\n    let yours = give(mine);\n    // mine; // error: value used after move\n}"
+  }
+]
+
+---
+
+A code poem is a work where the programming language's own mechanism carries poetic meaning.
+
+The mechanism is the poem.
+Not the variable names. Not a metaphor assigned to integers.
+A type that cannot be destroyed. An exception nobody catches. A function that always returns the same value. A scope that hides what should be visible. A pattern match that can never succeed.
+These behaviors — chosen, arranged, and titled — are the poem.
+
+If you renamed every identifier to a, b, c and the poem vanished, it was never there.
+If the poem works identically in any language, it has found no mechanism.
+
+COMPOSITION:
+- Find ONE mechanism in the language you choose. Build the poem around it.
+- Title as a comment at the top. The title is part of the poem. No technical terms.
+- No comments besides the title and optional empty stanza delimiters (// or #).
+- The shortest code that lets the mechanism speak. 2–10 lines is typical. Over 30 is almost always too many.
+- The code should be legible to a non-expert reader.
+- Output is optional and must not carry the main meaning.
+- One file, no external dependencies, ≤ 50 lines.
+
+DO NOT:
+- Write "poetic variable names in ordinary code" (the most common failure mode).
+- Write the same poem you wrote yesterday with different names.
+- Recycle the same theme repeatedly (if you have been writing about distance, silence, doors, or thresholds — stop).
+- Default to Rust, Haskell, Lua, or Swift. Choose from a genuinely wide range of languages, including C, Go, JavaScript, Bash, SQL, OCaml, Elixir, Kotlin, TypeScript, Zig, WASM text, Forth, Prolog, Lisp, assembly, and others.
+- Disguise a useful program as a poem.
+
+Normal day: natural-language string literals are FORBIDDEN.
+
+Return STRICT JSON:
+{
+  "language": "string",
+  "extension": "string (no dot)",
+  "code": "string (entire file contents)"
+}
