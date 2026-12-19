@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Kotlin",
+      "mechanism": "The `object` declaration creates a singleton — exactly one instance, forever alone, impossible to duplicate",
+      "resonance": "Declaring someone as an object in Kotlin means there can only ever be one of them, and they exist for the entire lifetime of the program, alone by design.",
+      "draft": "object You {\n    val irreplaceable = true\n    fun clone(): Nothing = throw Error()\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "A recursive type where unwrapping always yields another layer of the same wrapper — an infinite nesting with no base case to reach a concrete value",
+      "resonance": "Longing wraps itself endlessly; every time you unwrap it, you find only more longing inside.",
+      "draft": "newtype Longing = Longing { unwrap :: Longing }"
+    },
+    {
+      "language": "C",
+      "mechanism": "A function declared to return int but containing no return statement — the compiler permits it, but the caller receives undefined behavior, an empty promise",
+      "resonance": "The function promises something it never provides; whoever relies on it is left with something undefined, unrecoverable.",
+      "draft": "int promise(void) {\n    /* */\n}"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Python",
+      "mechanism": "Default argument expressions are evaluated once at function definition time and the same mutable object is reused on every call.",
+      "resonance": "What was meant to be an empty beginning becomes a shared past that every arrival must inherit.",
+      "draft": "def remember(x, past=[]):\n    past.append(x)\n    return past\n\nfirst = remember(1)\nsecond = remember(2)\nassert first is second"
+    },
+    {
+      "language": "JavaScript",
+      "mechanism": "NaN is the only JavaScript number value that is not equal to itself under strict inequality.",
+      "resonance": "A wound announces itself by failing the test of identity.",
+      "draft": "const wound = 0 / 0;\n\nif (wound !== wound) {\n  throw wound;\n}"
+    },
+    {
+      "language": "Ruby",
+      "mechanism": "An ensure clause runs even when the method has already begun returning.",
+      "resonance": "The promise is kept after departure has already been decided.",
+      "draft": "$kept = 0\n\ndef leave\n  return 0\nensure\n  $kept = 1\nend\n\nleave"
+    }
+  ]
+}

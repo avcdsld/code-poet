@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-20",
+  "timestamp": "2026-12-20T04-01-29",
+  "seed": "79484db0dd2c69bf",
+  "exceptionDay": false,
+  "language": "Haskell",
+  "extension": "hs",
+  "lines": 6,
+  "poemFile": "20261220-ca33135.hs",
+  "poemSha256": "ca3313524df7ce9271efaa4637c9311359a2e42b4b40d19853fdf0232b844b7f",
+  "discoveryPromptSha256": "8b96a92b932ddee6fff396af7d817c89cf3ee81d2a060bb7dd10489f4b5456fc",
+  "compositionPromptSha256": "c5e64ff0b80775d0d1b27bdd59427486c5aea1ad273c0c5e950c4ef79106faa0",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Kotlin",
+    "Haskell",
+    "C"
+  ],
+  "sketchMechanisms": [
+    "The `object` declaration creates a singleton — exactly one instance, forever alone, impossible to duplicate",
+    "A recursive type where unwrapping always yields another layer of the same wrapper — an infinite nesting with no base case to reach a concrete value",
+    "A function declared to return int but containing no return statement — the compiler permits it, but the caller receives undefined behavior, an empty promise"
+  ]
+}

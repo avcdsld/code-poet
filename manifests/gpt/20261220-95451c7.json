@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-20",
+  "timestamp": "2026-12-20T04-00-55",
+  "seed": "79484db0dd2c69bf",
+  "exceptionDay": false,
+  "language": "JavaScript",
+  "extension": "js",
+  "lines": 6,
+  "poemFile": "20261220-95451c7.js",
+  "poemSha256": "95451c778cf9ad4519f05a7eed96b66d7169054959e5665772b25740586a413f",
+  "discoveryPromptSha256": "29a16e5a964722041435bc919f0038f779ac2c33379ed72633c9a75ff6a5c640",
+  "compositionPromptSha256": "df44d45b2ee460a41e9dfb2daed5ed406bad8a50deefcd8c1b0e2154a6423bd5",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Python",
+    "JavaScript",
+    "Ruby"
+  ],
+  "sketchMechanisms": [
+    "Default argument expressions are evaluated once at function definition time and the same mutable object is reused on every call.",
+    "NaN is the only JavaScript number value that is not equal to itself under strict inequality.",
+    "An ensure clause runs even when the method has already begun returning."
+  ]
+}
