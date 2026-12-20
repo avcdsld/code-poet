@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Python",
+      "mechanism": "Assignment inside a function creates a local binding unless the name is explicitly declared global, so the outer binding is untouched.",
+      "resonance": "A room can use the same name as the world outside and still fail to change it.",
+      "draft": "outside = 0\n\ndef room():\n    outside = 1\n\nroom()\nassert outside == 0"
+    },
+    {
+      "language": "Prolog",
+      "mechanism": "Negation as failure treats a goal as false when it cannot be proven from the database.",
+      "resonance": "In a closed world, absence is not discovered; it is what the record cannot remember.",
+      "draft": "known(you).\ngone(X) :- \\+ known(X)."
+    },
+    {
+      "language": "Swift",
+      "mechanism": "Never is an uninhabited type, so an Optional<Never> can only be nil and optional binding can never enter the some branch.",
+      "resonance": "A place reserved for the impossible can hold only absence.",
+      "draft": "let absence: Never? = nil\nif let presence = absence {\n    presence\n}"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-21",
+  "timestamp": "2026-12-21T04-07-09",
+  "seed": "cee6bc9e5aa64c5b",
+  "exceptionDay": false,
+  "language": "Prolog",
+  "extension": "pl",
+  "lines": 6,
+  "poemFile": "20261221-553d154.pl",
+  "poemSha256": "553d154aac45348e3f0e5acb21a135954e95c9d2e15de8f9f5974266aeea5d80",
+  "discoveryPromptSha256": "7a073328f906cd064349a82c5e29346aeb06270446855403a571d25fb6e20dd3",
+  "compositionPromptSha256": "54fd7331fc3d0819f10ab51da45ac80ead95e6304127b3b252e1937258acc879",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Python",
+    "Prolog",
+    "Swift"
+  ],
+  "sketchMechanisms": [
+    "Assignment inside a function creates a local binding unless the name is explicitly declared global, so the outer binding is untouched.",
+    "Negation as failure treats a goal as false when it cannot be proven from the database.",
+    "Never is an uninhabited type, so an Optional<Never> can only be nil and optional binding can never enter the some branch."
+  ]
+}

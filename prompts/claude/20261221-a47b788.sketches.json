@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Kotlin",
+      "mechanism": "The `object` declaration creates a singleton — exactly one instance, forever alone, that can never be instantiated again.",
+      "resonance": "Declaring something as an object means it exists, but there will never be another like it — uniqueness enforced as loneliness.",
+      "draft": "object You\n\nfun main() {\n    val held = You\n    val again = You\n    println(held === again)\n}"
+    },
+    {
+      "language": "Go",
+      "mechanism": "Sending to a channel with no receiver blocks forever — a goroutine permanently suspended, waiting for someone who never arrives.",
+      "resonance": "A message offered to no one becomes an eternal pause; the program halts not from error but from the absence of a listener.",
+      "draft": "package main\n\nfunc main() {\n    unsaid := make(chan struct{})\n    unsaid <- struct{}{}\n}"
+    },
+    {
+      "language": "Prolog",
+      "mechanism": "A query that has no matching fact or rule simply returns `false` — not an error, just a quiet failure to prove existence.",
+      "resonance": "Asking whether something is remembered, when no fact was ever asserted, yields not an error but a silent no — forgetting is the default.",
+      "draft": "remembered(nothing).\n\n?- remembered(you)."
+    }
+  ]
+}

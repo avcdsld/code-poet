@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-21",
+  "timestamp": "2026-12-21T04-07-50",
+  "seed": "cee6bc9e5aa64c5b",
+  "exceptionDay": false,
+  "language": "Go",
+  "extension": "go",
+  "lines": 8,
+  "poemFile": "20261221-a47b788.go",
+  "poemSha256": "a47b7888848b483a45524c5a820a2d9962c0e1e2948393a31179c8ae6c41a360",
+  "discoveryPromptSha256": "675cda0479598609078b4c6dac2216d75fb2cf3a2ba857d485ff010f26e220e2",
+  "compositionPromptSha256": "32642f0145eed8935ab9bb27fb3abd097ea501a3cd35472666330e6a6add8178",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Kotlin",
+    "Go",
+    "Prolog"
+  ],
+  "sketchMechanisms": [
+    "The `object` declaration creates a singleton — exactly one instance, forever alone, that can never be instantiated again.",
+    "Sending to a channel with no receiver blocks forever — a goroutine permanently suspended, waiting for someone who never arrives.",
+    "A query that has no matching fact or rule simply returns `false` — not an error, just a quiet failure to prove existence."
+  ]
+}
