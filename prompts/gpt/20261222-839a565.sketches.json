@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "SQL",
+      "mechanism": "SQL's NULL is not equal to anything, even itself; comparisons with NULL evaluate to UNKNOWN, and WHERE returns only TRUE rows.",
+      "resonance": "The missing thing can be stored, but every direct attempt to find it fails.",
+      "draft": "CREATE TABLE memory (kept BOOLEAN);\nINSERT INTO memory VALUES (NULL);\nSELECT *\nFROM memory\nWHERE kept = NULL;"
+    },
+    {
+      "language": "Kotlin",
+      "mechanism": "The Nothing type is the bottom type: it can inhabit any expected type because execution never returns from it.",
+      "resonance": "After departure, any future can be declared, because none of it will be reached.",
+      "draft": "class Farewell : Throwable()\nfun leave(): Nothing {\n    throw Farewell()\n}\nval after: Int = leave()"
+    },
+    {
+      "language": "Lua",
+      "mechanism": "Assigning nil to a table field deletes that field; nil is both absence and removal from the structure.",
+      "resonance": "What is made nothing is not kept as nothing, but disappears from the world that could name it.",
+      "draft": "self = { heart = true }\nself.heart = nil\nif next(self) == nil then\n  self = nil\nend"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-22",
+  "timestamp": "2026-12-22T07-25-54",
+  "seed": "1b15890691719d46",
+  "exceptionDay": false,
+  "language": "Prolog",
+  "extension": "pl",
+  "lines": 8,
+  "poemFile": "20261222-5c02352.pl",
+  "poemSha256": "5c023520f7e4690a201912655e0d9bb18667f4e2df8df7a8305c8cf0a3db3cbc",
+  "discoveryPromptSha256": "9f05f8d3675e74d56e9b57a52bf069af9be25f98dd5f1715eb9ac4a463635934",
+  "compositionPromptSha256": "f8af8a6497acb490a909e17ecc8ad31ed494f396c7426fc8e6d7738c7f6999d0",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Swift",
+    "Kotlin",
+    "Prolog"
+  ],
+  "sketchMechanisms": [
+    "Optional chaining with nil coalescing — when you unwrap a chain of optionals and every link returns nil, the whole expression silently collapses to nothing",
+    "The 'object' keyword creates a singleton — exactly one instance can ever exist, enforced by the language",
+    "A query that has no matching facts fails — Prolog's closed-world assumption means anything not stated as true is false"
+  ]
+}

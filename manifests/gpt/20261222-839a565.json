@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-22",
+  "timestamp": "2026-12-22T07-25-22",
+  "seed": "1b15890691719d46",
+  "exceptionDay": false,
+  "language": "SQL",
+  "extension": "sql",
+  "lines": 5,
+  "poemFile": "20261222-839a565.sql",
+  "poemSha256": "839a565b5facd2ebaaa61fbfcd7be01b39006093a5623ff0c8668d1b51cc5887",
+  "discoveryPromptSha256": "d9787fbeb467a3a05c41711ab92dd443263e42d372abeb21dfe5448cf6290223",
+  "compositionPromptSha256": "a5a3149652d907eaa2e2114c03d5414f521d74ce8b0915792ebe4c6306ef3a3c",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "SQL",
+    "Kotlin",
+    "Lua"
+  ],
+  "sketchMechanisms": [
+    "SQL's NULL is not equal to anything, even itself; comparisons with NULL evaluate to UNKNOWN, and WHERE returns only TRUE rows.",
+    "The Nothing type is the bottom type: it can inhabit any expected type because execution never returns from it.",
+    "Assigning nil to a table field deletes that field; nil is both absence and removal from the structure."
+  ]
+}

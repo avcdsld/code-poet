@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Swift",
+      "mechanism": "Optional chaining with nil coalescing — when you unwrap a chain of optionals and every link returns nil, the whole expression silently collapses to nothing",
+      "resonance": "Reaching through a chain of connections to find someone, only to discover that when any single link is gone, the entire path to them dissolves.",
+      "draft": "struct You {\n  var voice: Voice?\n}\nstruct Voice {\n  var echo: Echo?\n}\nstruct Echo {\n  var warmth: Warmth?\n}\nstruct Warmth {}\nlet you: You? = nil\nlet found = you?.voice?.echo?.warmth"
+    },
+    {
+      "language": "Kotlin",
+      "mechanism": "The 'object' keyword creates a singleton — exactly one instance can ever exist, enforced by the language",
+      "resonance": "Some things in the world are unrepeatable; the language guarantees that this moment can never be instantiated again.",
+      "draft": "object ThisMoment {\n  val passed = true\n  operator fun invoke(): Nothing = throw IllegalStateException()\n}"
+    },
+    {
+      "language": "Prolog",
+      "mechanism": "A query that has no matching facts fails — Prolog's closed-world assumption means anything not stated as true is false",
+      "resonance": "In a world that only knows what it has been told, asking about what was never spoken yields silence — not denial, just the absence of proof.",
+      "draft": "remembered(spring).\nremembered(laughter).\n\n%% ?- remembered(you).\n%% false."
+    }
+  ]
+}
