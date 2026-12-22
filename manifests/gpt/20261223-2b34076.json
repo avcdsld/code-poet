@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-23",
+  "timestamp": "2026-12-23T05-42-57",
+  "seed": "26e2652b0ec90283",
+  "exceptionDay": false,
+  "language": "Swift",
+  "extension": "swift",
+  "lines": 11,
+  "poemFile": "20261223-2b34076.swift",
+  "poemSha256": "2b3407641790546e9f91fe9678716bc764e60b81c31de2082bd9b4847259f348",
+  "discoveryPromptSha256": "c6f86099b95ccc7bd880f63feb9b765b6913317aabcbb1e824ffc421ff2abfcd",
+  "compositionPromptSha256": "9b7e21f1b5e97a7e174f2d850d8f8c6adbb8202d571b3b57a5613c28c9fcf559",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Python",
+    "C",
+    "Swift"
+  ],
+  "sketchMechanisms": [
+    "`del` removes a name binding, not the object itself; any remaining reference keeps the object alive.",
+    "A block-scope `static` variable is initialized once and persists for the entire program, retaining state across calls.",
+    "A `weak` reference to a class instance is automatically set to `nil` when the instance is deallocated."
+  ]
+}

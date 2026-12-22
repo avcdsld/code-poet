@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-23",
+  "timestamp": "2026-12-23T05-43-25",
+  "seed": "26e2652b0ec90283",
+  "exceptionDay": false,
+  "language": "Kotlin",
+  "extension": "kt",
+  "lines": 16,
+  "poemFile": "20261223-f1542fe.kt",
+  "poemSha256": "f1542fe1943d36eb800c9c0258eca8698e38ffd02f2d492ac2f228e3b5aff5ae",
+  "discoveryPromptSha256": "2058f457d4f84116f46022facab424a22c6ea44a49e7dcc640f2384f736d2bb6",
+  "compositionPromptSha256": "cf8547aab5a3c7e105b74151f96e2eb244cc964d8df503349be7cc651a99693d",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Swift",
+    "Kotlin",
+    "C"
+  ],
+  "sketchMechanisms": [
+    "Optional chaining — when any link in the chain is nil, the entire expression silently evaluates to nil, propagating absence without error",
+    "The 'object' declaration creates a singleton — exactly one instance can ever exist, enforced by the language",
+    "A function declared with a return type that never returns a value — the compiler may warn, but the absence is permitted"
+  ]
+}

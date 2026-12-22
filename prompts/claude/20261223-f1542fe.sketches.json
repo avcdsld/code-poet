@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Swift",
+      "mechanism": "Optional chaining — when any link in the chain is nil, the entire expression silently evaluates to nil, propagating absence without error",
+      "resonance": "A single missing person in a lineage erases the whole future, and Swift treats this silent disappearance as normal.",
+      "draft": "let future = grandmother?.mother?.me?.child?.child\n// nil"
+    },
+    {
+      "language": "Kotlin",
+      "mechanism": "The 'object' declaration creates a singleton — exactly one instance can ever exist, enforced by the language",
+      "resonance": "Declaring something as the only one of its kind is both a structural guarantee and an unbearable loneliness.",
+      "draft": "object You {\n    val here: Boolean = true\n    fun find(): You = this\n}\n\nfun main() {\n    val always = You.find()\n    val also = You.find()\n    println(always === also) // true\n}"
+    },
+    {
+      "language": "C",
+      "mechanism": "A function declared with a return type that never returns a value — the compiler may warn, but the absence is permitted",
+      "resonance": "Promising something and then giving nothing back is a valid program; the language lets you break your own contract.",
+      "draft": "int promise(void) {\n    for (;;)\n        ;\n}"
+    }
+  ]
+}

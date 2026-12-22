@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Python",
+      "mechanism": "`del` removes a name binding, not the object itself; any remaining reference keeps the object alive.",
+      "resonance": "The self can erase its name, but not the memory that still holds it.",
+      "draft": "class Self:\n    def leave(self):\n        remembered = self\n        del self\n        return remembered"
+    },
+    {
+      "language": "C",
+      "mechanism": "A block-scope `static` variable is initialized once and persists for the entire program, retaining state across calls.",
+      "resonance": "Each return to absence leaves a count behind, because some part of it cannot be re-created or cleared.",
+      "draft": "int absence(void) {\n    static int heart;\n    return ++heart;\n}"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "A `weak` reference to a class instance is automatically set to `nil` when the instance is deallocated.",
+      "resonance": "What is held weakly does not break; it quietly becomes nothing when the last strong hold is gone.",
+      "draft": "final class Beloved {}\nfinal class Mourner {\n    weak var beloved: Beloved?\n}\nvar beloved: Beloved? = Beloved()\nlet mourner = Mourner()\nmourner.beloved = beloved\nbeloved = nil"
+    }
+  ]
+}
