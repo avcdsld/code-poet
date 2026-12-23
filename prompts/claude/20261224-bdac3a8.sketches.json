@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Swift",
+      "mechanism": "Optional chaining returns nil and silently stops evaluation when any link in the chain is nil",
+      "resonance": "Reaching for someone through a chain of connections, but if any single link is gone, the whole attempt quietly resolves to nothing.",
+      "draft": "struct You {\n  var heart: Heart?\n}\nstruct Heart {\n  var room: Room?\n}\nstruct Room {\n  var me: Bool?\n}\nlet you = You(heart: Heart(room: Room(me: nil)))\nlet found = you.heart?.room?.me"
+    },
+    {
+      "language": "Python",
+      "mechanism": "A generator that yields once and then is exhausted forever — StopIteration is raised on all subsequent calls",
+      "resonance": "Some things can only be given once; after that, asking again yields nothing — the capacity is permanently spent.",
+      "draft": "def first_kiss():\n    yield\n\nf = first_kiss()\nnext(f)\nnext(f)"
+    },
+    {
+      "language": "SQL",
+      "mechanism": "A LEFT JOIN preserves all rows from the left table even when no match exists on the right, filling the right side with NULL",
+      "resonance": "You remain whole even when no one stands beside you — but the emptiness where someone could have been is still visible.",
+      "draft": "SELECT self.name, other.name\nFROM   self\nLEFT JOIN other\nON self.reaching_for = other.id"
+    }
+  ]
+}

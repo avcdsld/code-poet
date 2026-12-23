@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-24",
+  "timestamp": "2026-12-24T05-28-28",
+  "seed": "f02c3d16039faf43",
+  "exceptionDay": false,
+  "language": "Python",
+  "extension": "py",
+  "lines": 7,
+  "poemFile": "20261224-9e066ed.py",
+  "poemSha256": "9e066ed5841f8b014f041fbc771a324008972d5854fe3522528d4615ecee231c",
+  "discoveryPromptSha256": "7f969f59f4d776bcdece659d47dac90121c70b2a4d19ea84cb69353d0d3a0ee6",
+  "compositionPromptSha256": "8e18ae5666f8db28164ae490337851d6ad99456e640dc80420c603c772081f43",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Python",
+    "Go",
+    "C"
+  ],
+  "sketchMechanisms": [
+    "A context manager's __exit__ method suppresses any exception from the with block when it returns True.",
+    "A deferred function runs after return has begun but before the named result value is delivered, and may still mutate it.",
+    "A block-scope static variable has local visibility but static storage duration, so it persists across calls."
+  ]
+}

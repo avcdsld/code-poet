@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Python",
+      "mechanism": "A context manager's __exit__ method suppresses any exception from the with block when it returns True.",
+      "resonance": "The wound happens, is received, and is deliberately not allowed to escape.",
+      "draft": "class Mercy:\n    def __enter__(self): return self\n    def __exit__(self, *wound): return True\nwith Mercy():\n    1 / 0"
+    },
+    {
+      "language": "Go",
+      "mechanism": "A deferred function runs after return has begun but before the named result value is delivered, and may still mutate it.",
+      "resonance": "The final gesture revises the departure into staying.",
+      "draft": "func leave() (stays bool) {\n    stays = false\n    defer func() { stays = true }()\n    return\n}"
+    },
+    {
+      "language": "C",
+      "mechanism": "A block-scope static variable has local visibility but static storage duration, so it persists across calls.",
+      "resonance": "What is private and gone still accumulates every time it is entered.",
+      "draft": "int absence(void) {\n    static int count;\n    return ++count;\n}"
+    }
+  ]
+}
