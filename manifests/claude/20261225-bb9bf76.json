@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-25",
+  "timestamp": "2026-12-25T05-30-26",
+  "seed": "cdb5fa473e748ce9",
+  "exceptionDay": false,
+  "language": "Java",
+  "extension": "java",
+  "lines": 10,
+  "poemFile": "20261225-bb9bf76.java",
+  "poemSha256": "bb9bf76a5a129ed9b84f2bdfba7815399ad1917e7e5790e22893ae94dae7ace1",
+  "discoveryPromptSha256": "3c7223804d0556ebff1130032fe59a525a7c8bb59708d6cb71ae361cc5317e41",
+  "compositionPromptSha256": "f11207bdb83b39425722dec6f16504ada55b8821f175a8eef443c0262301fa82",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Rust",
+    "Swift",
+    "Java"
+  ],
+  "sketchMechanisms": [
+    "Borrowing rules prevent simultaneous mutable access — you cannot hold two mutable references to the same value at the same time",
+    "Optionals and force-unwrapping — accessing a nil optional with ! causes a fatal runtime crash",
+    "A final variable must be assigned exactly once and can never be reassigned — the compiler enforces permanence"
+  ]
+}

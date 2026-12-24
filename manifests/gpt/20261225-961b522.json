@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-25",
+  "timestamp": "2026-12-25T05-29-50",
+  "seed": "cdb5fa473e748ce9",
+  "exceptionDay": false,
+  "language": "Lean",
+  "extension": "lean",
+  "lines": 5,
+  "poemFile": "20261225-961b522.lean",
+  "poemSha256": "961b5225a4f8fa77d1d8b48711e40a77666d5a26eecc6ee5dabdd350c1b7f138",
+  "discoveryPromptSha256": "332bda1cf95432dadf7e3200b87126aeab1c819514dc961fc6e83bca4c9dc5bf",
+  "compositionPromptSha256": "a597874285098a08110c954b9c2ea7c609f141f3f4e4f317753514abddc65d70",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Go",
+    "Elixir",
+    "Lean"
+  ],
+  "sketchMechanisms": [
+    "A receive from a nil channel blocks forever; communication cannot occur because the channel was never made.",
+    "The pin operator ^ prevents rebinding and forces a value to match what was already held, raising MatchError if it differs.",
+    "False has no constructors, and its eliminator can produce any type only from an impossible proof."
+  ]
+}

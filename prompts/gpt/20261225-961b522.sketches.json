@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Go",
+      "mechanism": "A receive from a nil channel blocks forever; communication cannot occur because the channel was never made.",
+      "resonance": "Waiting on an unmade path turns expectation into a permanent stillness.",
+      "draft": "package main\n\nfunc main() {\n    var x chan struct{}\n    <-x\n}"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "The pin operator ^ prevents rebinding and forces a value to match what was already held, raising MatchError if it differs.",
+      "resonance": "What is pinned may be recognized again, but cannot be quietly changed into something else.",
+      "draft": "x = :once\n^x = :once\n^x = :again"
+    },
+    {
+      "language": "Lean",
+      "mechanism": "False has no constructors, and its eliminator can produce any type only from an impossible proof.",
+      "resonance": "From an absence that can never arrive, every answer is allowed and none can be used.",
+      "draft": "universe u\ndef from_nowhere {α : Sort u} (h : False) : α :=\n  False.elim h"
+    }
+  ]
+}
