@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Go",
+      "mechanism": "Receiving from a nil channel blocks forever; if every goroutine is blocked, the runtime detects a deadlock.",
+      "resonance": "A listener aimed at nothing can still make the whole world stop.",
+      "draft": "package main\n\nfunc main() {\n    var silence chan struct{}\n    <-silence\n}"
+    },
+    {
+      "language": "C",
+      "mechanism": "The operand of sizeof is not evaluated when it is not a variable-length array, so an undefined function can be measured without being called.",
+      "resonance": "What never arrives can still leave a measurable shape.",
+      "draft": "int gone(void);\n\nint main(void) {\n    return sizeof(gone());\n}"
+    },
+    {
+      "language": "C++",
+      "mechanism": "A copy constructor marked = delete participates in overload resolution but makes copying a compile-time error.",
+      "resonance": "Some things may be held once but never reproduced.",
+      "draft": "struct Memory {\n  Memory() = default;\n  Memory(const Memory&) = delete;\n};\n\nint main() {\n  Memory first;\n  Memory second = first;\n}"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-26",
+  "timestamp": "2026-12-26T05-27-04",
+  "seed": "69c414670143d13c",
+  "exceptionDay": false,
+  "language": "Rust",
+  "extension": "rs",
+  "lines": 8,
+  "poemFile": "20261226-3dfeefc.rs",
+  "poemSha256": "3dfeefcff1118068ea335df3d808cc2da6c088e480ec67eb4620b5f53da62c2d",
+  "discoveryPromptSha256": "3ca00c60e67ca86a53918acdb73f5c08ee8f3723b35a28f10e09b4148f0c72ed",
+  "compositionPromptSha256": "4c12547e7520176f504a18dd88e310c8384ffc8f45ec7e2970c652b5da9e35ec",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Rust",
+    "Swift",
+    "Elixir"
+  ],
+  "sketchMechanisms": [
+    "Ownership transfer and move semantics — once a value is moved, the original binding becomes inaccessible, causing a compile error if used again",
+    "Weak references automatically become nil when the referenced object is deallocated, requiring optional unwrapping to access",
+    "Immutable variable rebinding — in Elixir, variables can be rebound but the previous value is never mutated, it simply becomes unreachable"
+  ]
+}

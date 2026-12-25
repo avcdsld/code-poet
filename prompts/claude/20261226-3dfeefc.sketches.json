@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership transfer and move semantics — once a value is moved, the original binding becomes inaccessible, causing a compile error if used again",
+      "resonance": "Letting go means the original can never hold it again; the compiler enforces the irreversibility of giving.",
+      "draft": "fn main() {\n    let heart = String::new();\n    let you = heart;\n    let _ = heart;\n}"
+    },
+    {
+      "language": "Swift",
+      "mechanism": "Weak references automatically become nil when the referenced object is deallocated, requiring optional unwrapping to access",
+      "resonance": "A memory held weakly fades to nothing on its own — you reach for it and find only absence.",
+      "draft": "class Moment {\n    var light = true\n}\nclass Self {\n    weak var memory: Moment?\n}\nlet brief = Self()\nbrief.memory?.light"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "Immutable variable rebinding — in Elixir, variables can be rebound but the previous value is never mutated, it simply becomes unreachable",
+      "resonance": "You can become someone new, but you can never change who you were.",
+      "draft": "who_i_am = :before\nwho_i_am = :after\n_ = :before"
+    }
+  ]
+}

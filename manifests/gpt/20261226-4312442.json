@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-26",
+  "timestamp": "2026-12-26T05-26-22",
+  "seed": "69c414670143d13c",
+  "exceptionDay": false,
+  "language": "C",
+  "extension": "c",
+  "lines": 6,
+  "poemFile": "20261226-4312442.c",
+  "poemSha256": "43124428cd54c83c761f0b5948a37560f93599ffd6132c714f221b1a8e7873e3",
+  "discoveryPromptSha256": "9012ff9295c1e2ead6005680f654b2f7cffcddbee00309706463b0d88fb531da",
+  "compositionPromptSha256": "8825b0b7fd67da1648269634248dfa18f1cad81d0a253d7568c9d947f5f898ee",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Go",
+    "C",
+    "C++"
+  ],
+  "sketchMechanisms": [
+    "Receiving from a nil channel blocks forever; if every goroutine is blocked, the runtime detects a deadlock.",
+    "The operand of sizeof is not evaluated when it is not a variable-length array, so an undefined function can be measured without being called.",
+    "A copy constructor marked = delete participates in overload resolution but makes copying a compile-time error."
+  ]
+}
