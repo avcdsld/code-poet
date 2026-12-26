@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Swift",
+      "mechanism": "weak references automatically become nil when the referenced object is deallocated",
+      "resonance": "A relationship declared weak loses its hold the moment the other side lets go — the language enforces the asymmetry of attachment.",
+      "draft": "class You {\n  weak var us: Memory?\n}\n\nclass Memory {\n  var you: You\n  init() { self.you = You() }\n  deinit {}\n}\n\nvar past: Memory? = Memory()\npast = nil\n// us is already nil"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "the type Maybe wraps a value that may or may not exist, forcing every consumer to handle absence",
+      "resonance": "You cannot reach for what was given without first confronting the possibility that nothing is there.",
+      "draft": "held :: Maybe a -> Maybe a\nheld Nothing  = Nothing\nheld (Just x) = Just x\n\ngone :: Maybe a -> Maybe a\ngone _        = Nothing\n\nlife :: Maybe a -> Maybe a\nlife = gone . held"
+    },
+    {
+      "language": "C",
+      "mechanism": "a function declared with a return type that never returns a value — undefined behavior the compiler silently permits",
+      "resonance": "Promising something you never deliver is not an error the world catches — it simply proceeds as if everything is fine.",
+      "draft": "int promise(void) {\n  for(;;) {\n  }\n}\n\nint main(void) {\n  int kept = promise();\n  return kept;\n}"
+    }
+  ]
+}

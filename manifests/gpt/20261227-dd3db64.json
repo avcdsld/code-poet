@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-27",
+  "timestamp": "2026-12-27T04-18-17",
+  "seed": "35aa871066443384",
+  "exceptionDay": false,
+  "language": "Kotlin",
+  "extension": "kt",
+  "lines": 6,
+  "poemFile": "20261227-dd3db64.kt",
+  "poemSha256": "dd3db64fc372666a7480027d09b8af1c675c79f8db973c566948f8845a532237",
+  "discoveryPromptSha256": "4a056513e36f44c23ed155eb708753cd90bd5090ea67d2c98e6af3e7d1faf4df",
+  "compositionPromptSha256": "4d86de147de04d2bcebc14146a0d85230576cf675bec414fce23a1e1fe01da73",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Haskell",
+    "Ada",
+    "Kotlin"
+  ],
+  "sketchMechanisms": [
+    "Lazy evaluation allows a recursively defined infinite list to exist, while only the demanded head is evaluated.",
+    "A constrained subtype enforces its range at runtime, raising Constraint_Error when assignment falls outside it.",
+    "The bottom type Nothing is a subtype of every type, so a non-returning expression can satisfy any required type."
+  ]
+}

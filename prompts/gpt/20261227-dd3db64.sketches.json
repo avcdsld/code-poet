@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "Lazy evaluation allows a recursively defined infinite list to exist, while only the demanded head is evaluated.",
+      "resonance": "Endlessness does not have to be completed to be real; the present can be taken from an infinite promise.",
+      "draft": "forever :: [()]\nforever = () : forever\n\nnow :: ()\nnow = head forever"
+    },
+    {
+      "language": "Ada",
+      "mechanism": "A constrained subtype enforces its range at runtime, raising Constraint_Error when assignment falls outside it.",
+      "resonance": "The body permits only one living value, and the attempt to fall below it is rejected by the law of its own definition.",
+      "draft": "procedure Still is\n   subtype Pulse is Integer range 1 .. 1;\n   Beat : Pulse := 1;\nbegin\n   Beat := Beat - 1;\nend Still;"
+    },
+    {
+      "language": "Kotlin",
+      "mechanism": "The bottom type Nothing is a subtype of every type, so a non-returning expression can satisfy any required type.",
+      "resonance": "What never arrives can be accepted in place of anything, because no contradiction will ever return to disprove it.",
+      "draft": "fun absence(): Nothing = absence()\n\nval gift: Int = absence()\nval home: List<Unit> = absence()"
+    }
+  ]
+}

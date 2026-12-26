@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-27",
+  "timestamp": "2026-12-27T04-18-48",
+  "seed": "35aa871066443384",
+  "exceptionDay": false,
+  "language": "Swift",
+  "extension": "swift",
+  "lines": 15,
+  "poemFile": "20261227-c807fe7.swift",
+  "poemSha256": "c807fe729124901e67dd594074005f3a2a9e322e421b95a70a3b4bc8af2d1cae",
+  "discoveryPromptSha256": "25f87722f3d92a492e02c22da1d044975867ef777750139e6a2ffb4985c9ea96",
+  "compositionPromptSha256": "1e703409a766a2275efd0dbf110235d3c80e73f4f3e3e8d49cbb144e84199ae4",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Swift",
+    "Haskell",
+    "C"
+  ],
+  "sketchMechanisms": [
+    "weak references automatically become nil when the referenced object is deallocated",
+    "the type Maybe wraps a value that may or may not exist, forcing every consumer to handle absence",
+    "a function declared with a return type that never returns a value — undefined behavior the compiler silently permits"
+  ]
+}
