@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-28",
+  "timestamp": "2026-12-28T04-28-19",
+  "seed": "949581c6a7eb23bf",
+  "exceptionDay": false,
+  "language": "Go",
+  "extension": "go",
+  "lines": 7,
+  "poemFile": "20261228-b83f76d.go",
+  "poemSha256": "b83f76d88e68fbf9960e9b076ad8b847fe9b99092f996547fccdc3c0eaf2aa63",
+  "discoveryPromptSha256": "6833ea6830c826d1ba21824fdbc2fd4e8052580bd1c91ff2294ff72452e4cf92",
+  "compositionPromptSha256": "6d150a782cc7714343be70b075072c6908c5080dcba5bafcc74fc797d71f9104",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Go",
+    "Racket"
+  ],
+  "sketchMechanisms": [
+    "Ownership move semantics: passing a non-Copy value to a function transfers ownership, and any later use is a compile-time error.",
+    "Receiving from a nil channel blocks forever because the channel has no sender and no queue.",
+    "delay creates a promise whose body is not evaluated until explicitly forced, so even an error remains dormant."
+  ]
+}

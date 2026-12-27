@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type indicates a function that can never return a value — it either throws or loops infinitely.",
+      "resonance": "A promise of return that the type system itself declares impossible becomes a portrait of irreversible departure.",
+      "draft": "function leave(): never {\n  throw undefined;\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "The 'fix' combinator finds the fixed point of a function, enabling infinite self-reference — fix f = f (fix f) — which only resolves if laziness lets it.",
+      "resonance": "To find yourself, you must first apply yourself to the act of finding yourself: identity as infinite recursion held together only by patience.",
+      "draft": "import Data.Function (fix)\n\nself :: a -> a\nself = fix id"
+    },
+    {
+      "language": "C",
+      "mechanism": "A static local variable persists across function calls — it remembers, even though the function's scope 'forgets' everything else each time it returns.",
+      "resonance": "The function ends and begins again with no memory, except for one thing it can never let go of.",
+      "draft": "void us(void) {\n  static int held = 1;\n  int everything_else;\n  everything_else = 0;\n  held++;\n}"
+    }
+  ]
+}

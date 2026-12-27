@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership move semantics: passing a non-Copy value to a function transfers ownership, and any later use is a compile-time error.",
+      "resonance": "What is truly given away cannot be quietly used as if it still belonged to you.",
+      "draft": "struct Heart;\n\nfn give(_x: Heart) {}\n\nfn main() {\n    let mine = Heart;\n    give(mine);\n    let _after = mine;\n}"
+    },
+    {
+      "language": "Go",
+      "mechanism": "Receiving from a nil channel blocks forever because the channel has no sender and no queue.",
+      "resonance": "Waiting for an answer from no connection becomes an infinite posture rather than an event.",
+      "draft": "package main\n\nfunc main() {\n    var reply chan struct{}\n    <-reply\n}"
+    },
+    {
+      "language": "Racket",
+      "mechanism": "delay creates a promise whose body is not evaluated until explicitly forced, so even an error remains dormant.",
+      "resonance": "Some pain exists completely and still does not happen until touched.",
+      "draft": "#lang racket\n(define wound (delay (/ 1 0)))\n(define day (void))"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-28",
+  "timestamp": "2026-12-28T04-29-02",
+  "seed": "949581c6a7eb23bf",
+  "exceptionDay": false,
+  "language": "C",
+  "extension": "c",
+  "lines": 22,
+  "poemFile": "20261228-270e6da.c",
+  "poemSha256": "270e6da3f0273858dc0e5a5099ed6a04fe6e4c4b641657ea4f10186ffcea02e4",
+  "discoveryPromptSha256": "c9ae29fe759049d9a290c8c65626add2caef91bf361329effb6a695d410ca4d4",
+  "compositionPromptSha256": "30a490bab2d25d8e2e5cb05cbc7272775e518a3e84300849f52199dd5f4ddfd8",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "TypeScript",
+    "Haskell",
+    "C"
+  ],
+  "sketchMechanisms": [
+    "The 'never' return type indicates a function that can never return a value — it either throws or loops infinitely.",
+    "The 'fix' combinator finds the fixed point of a function, enabling infinite self-reference — fix f = f (fix f) — which only resolves if laziness lets it.",
+    "A static local variable persists across function calls — it remembers, even though the function's scope 'forgets' everything else each time it returns."
+  ]
+}
