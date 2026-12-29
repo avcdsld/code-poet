@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "TypeScript",
+      "mechanism": "TypeScript's 'never' type represents values that never occur — a function returning 'never' can never successfully complete.",
+      "resonance": "A promise that resolves to never is a commitment that can never be fulfilled, yet the type system accepts it as valid — the structure of waiting without arrival.",
+      "draft": "type Waiting = Promise<never>;\n\nasync function love(): Waiting {\n  for (;;) {\n    await new Promise(r => setTimeout(r, 1));\n  }\n}"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "In Elixir, a GenServer process that receives no handle_info clause will silently discard unrecognized messages — they arrive but are never processed.",
+      "resonance": "Messages sent to someone who has no way to receive them vanish without error, without acknowledgment — the sender never knows they were ignored.",
+      "draft": "defmodule Unanswered do\n  use GenServer\n\n  def init(state), do: {:ok, state}\n\n  def call(pid) do\n    send(pid, :are_you_there)\n    send(pid, :i_miss_you)\n    send(pid, :please)\n  end\nend"
+    },
+    {
+      "language": "Scala",
+      "mechanism": "Scala's sealed trait with pattern matching requires exhaustive cases — but a sealed trait with no subtypes makes matching impossible; there is nothing to match against.",
+      "resonance": "A category that exists but contains no instances — the name for something that was never born, yet the compiler acknowledges its absence.",
+      "draft": "sealed trait WhatWeAlmostHad\n\ndef remember(it: WhatWeAlmostHad): Nothing = it match {\n  // exhaustive: there are no cases\n}"
+    }
+  ]
+}

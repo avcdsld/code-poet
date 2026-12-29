@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Move semantics transfer ownership; using a non-Copy value after it has been moved is a compile-time error.",
+      "resonance": "What is truly given away cannot be offered again by the one who gave it.",
+      "draft": "struct Heart;\nfn give(_: Heart) {}\nfn main() {\n    let heart = Heart;\n    give(heart);\n    give(heart);\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Lazy evaluation does not evaluate a recursive bottom value when it is passed to a function that ignores its argument.",
+      "resonance": "Some collapses can remain present forever, so long as no one asks them to unfold.",
+      "draft": "grief = grief\nmain = print (const 0 grief)"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "The pin operator matches against an existing binding instead of rebinding it, raising a MatchError when the new value differs.",
+      "resonance": "A pinned memory will recognize itself, but refuses to become someone else.",
+      "draft": "memory = :you\n^memory = :you\n^memory = :me"
+    }
+  ]
+}

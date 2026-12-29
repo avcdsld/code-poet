@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-29",
+  "timestamp": "2026-12-29T09-05-58",
+  "seed": "e650e36ee7d7d036",
+  "exceptionDay": false,
+  "language": "Elixir",
+  "extension": "exs",
+  "lines": 4,
+  "poemFile": "20261229-ac216cf.exs",
+  "poemSha256": "ac216cfb3ad2d9cba0f76378177b19c134f8c9aff25635313ddb25f2f675815b",
+  "discoveryPromptSha256": "20af390f844858f94767019caf4fc97e0b4052c0f95b8e265680b8e77da96b57",
+  "compositionPromptSha256": "278629c84974c97f4c46a5971b1ee42b9c9d729189a71e72f725e7f8111b1e22",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "Elixir"
+  ],
+  "sketchMechanisms": [
+    "Move semantics transfer ownership; using a non-Copy value after it has been moved is a compile-time error.",
+    "Lazy evaluation does not evaluate a recursive bottom value when it is passed to a function that ignores its argument.",
+    "The pin operator matches against an existing binding instead of rebinding it, raising a MatchError when the new value differs."
+  ]
+}

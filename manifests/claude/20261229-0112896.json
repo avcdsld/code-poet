@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-29",
+  "timestamp": "2026-12-29T09-06-30",
+  "seed": "e650e36ee7d7d036",
+  "exceptionDay": false,
+  "language": "Scala",
+  "extension": "scala",
+  "lines": 7,
+  "poemFile": "20261229-0112896.scala",
+  "poemSha256": "0112896fb5eb1bc49ecbc7349dca0798f0ce5bcbf15b367918c6da2adf43e993",
+  "discoveryPromptSha256": "2fe518fea88d0aeb971a1b7a4bd2398f9852168e3a77b8627609b4c9180e3340",
+  "compositionPromptSha256": "a47ea850e1366850b27510bf5bc675f94668262faabbb7b3c42a702891e71ce4",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "TypeScript",
+    "Elixir",
+    "Scala"
+  ],
+  "sketchMechanisms": [
+    "TypeScript's 'never' type represents values that never occur — a function returning 'never' can never successfully complete.",
+    "In Elixir, a GenServer process that receives no handle_info clause will silently discard unrecognized messages — they arrive but are never processed.",
+    "Scala's sealed trait with pattern matching requires exhaustive cases — but a sealed trait with no subtypes makes matching impossible; there is nothing to match against."
+  ]
+}
