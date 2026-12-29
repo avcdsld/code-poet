@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-30",
+  "timestamp": "2026-12-30T06-45-22",
+  "seed": "fbfcb435c0af1cf3",
+  "exceptionDay": false,
+  "language": "OCaml",
+  "extension": "ml",
+  "lines": 6,
+  "poemFile": "20261230-98b9b4f.ml",
+  "poemSha256": "98b9b4fb8f34e43e36eaadf7e83231dde60aa4301861bc958a4a75d8ff2882fa",
+  "discoveryPromptSha256": "f9f013a4519dee8f5a962188cdd0d5ddd389ed47163fb61f711961dd9ebdec4b",
+  "compositionPromptSha256": "f50abffabf655eee5ac4c05d8dcb855e8624b217acdd595858bdf96fad4a9569",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "OCaml"
+  ],
+  "sketchMechanisms": [
+    "Ownership move semantics: a non-Copy value passed by value is consumed, and any later use is rejected by the compiler.",
+    "A self-referential polymorphic definition denotes bottom: it can have any type only because evaluating it never produces a value.",
+    "An empty variant type has no constructors, so a refutation case proves that matching it is impossible and may return any type."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership move semantics: a non-Copy value passed by value is consumed, and any later use is rejected by the compiler.",
+      "resonance": "What has truly been given cannot be given again; the language itself refuses the second offering.",
+      "draft": "struct Heart;\n\nfn take(_: Heart) {}\nfn give(x: Heart) {\n    take(x);\n    take(x);\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "A self-referential polymorphic definition denotes bottom: it can have any type only because evaluating it never produces a value.",
+      "resonance": "An absence can satisfy every expected shape, so long as no one asks it to arrive.",
+      "draft": "x :: a\nx = x"
+    },
+    {
+      "language": "OCaml",
+      "mechanism": "An empty variant type has no constructors, so a refutation case proves that matching it is impossible and may return any type.",
+      "resonance": "From a place no one can enter, every outcome is formally permitted but none can happen.",
+      "draft": "type never = |\n\nlet cross (x : never) : 'a =\n  match x with\n  | _ -> ."
+    }
+  ]
+}

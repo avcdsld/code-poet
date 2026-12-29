@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "TypeScript",
+      "mechanism": "TypeScript's 'never' return type indicates a function that never returns — it either throws or runs forever, and the type system enforces that no value can inhabit this type.",
+      "resonance": "A promise to stay becomes a type-level guarantee: the function that waits for you can never return, and the compiler itself will reject any attempt to end that waiting.",
+      "draft": "function waiting_for_you(): never {\n  while (true) {}\n}"
+    },
+    {
+      "language": "Elixir",
+      "mechanism": "In Elixir, a process can link itself to another with Process.link — if either process dies, the other dies too, unless it traps exits. This is a fundamental OTP supervision mechanism.",
+      "resonance": "Two processes bound so that neither can survive the other's ending — mutual destruction encoded as a runtime guarantee.",
+      "draft": "defmodule Us do\n  def begin(you) do\n    Process.link(you)\n    receive do\n      :forever -> :never\n    end\n  end\nend"
+    },
+    {
+      "language": "Ruby",
+      "mechanism": "Ruby's method_missing is called whenever an object receives a message it doesn't understand — it can respond to anything, yet truly knows nothing.",
+      "resonance": "An object that answers every question asked of it with the question itself, because understanding was never the point — only the willingness to receive.",
+      "draft": "class Listener\n  def method_missing(what, *_)\n    what\n  end\n\n  def respond_to_missing?(*)\n    true\n  end\nend"
+    }
+  ]
+}
