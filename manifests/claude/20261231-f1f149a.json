@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-31",
+  "timestamp": "2026-12-31T08-48-53",
+  "seed": "db22407c8b91f445",
+  "exceptionDay": false,
+  "language": "Ruby",
+  "extension": "rb",
+  "lines": 18,
+  "poemFile": "20261231-f1f149a.rb",
+  "poemSha256": "f1f149a186a171015784e111c63a79f93fe8d653b5f0dcdad098b81abdf947d7",
+  "discoveryPromptSha256": "fd81ae74634d1c438bf4836800b65b1a4fbcdebecf19b9a442c28ced4c16cb34",
+  "compositionPromptSha256": "a5f83f9b624b731ee0e444fe3e9cd335cb0101f2bcaf31b32b6c2ff4cc1719be",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Haskell",
+    "TypeScript",
+    "Ruby"
+  ],
+  "sketchMechanisms": [
+    "The Maybe monad's fromMaybe function, which provides a default value when Nothing is encountered — the act of substituting absence with something chosen.",
+    "TypeScript's 'never' type represents values that can never occur — a function returning 'never' cannot successfully complete, yet here it is called 'wait'.",
+    "Ruby's method_missing hook intercepts calls to undefined methods — the object responds to anything you say, but has no real method to offer back."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "A non-Copy value is moved by assignment, and the original binding becomes unusable at compile time.",
+      "resonance": "Departure is not metaphorical here: once the body is elsewhere, the old name cannot touch it again.",
+      "draft": "struct Body;\n\nfn main() {\n    let body = Body;\n    let elsewhere = body;\n    body;\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Non-strict evaluation allows undefined bottom to exist harmlessly when it is never demanded.",
+      "resonance": "The wound is present in the program, but the day can continue as long as no one forces it open.",
+      "draft": "wound = undefined\ntoday = const () wound\nmain = print today"
+    },
+    {
+      "language": "Erlang",
+      "mechanism": "A receive with no message clauses and an after infinity timeout has no matching event and no timeout, so it suspends forever.",
+      "resonance": "The waiting is complete because the language has removed every possible way for it to end.",
+      "draft": "wait() ->\n    receive after infinity -> ok end."
+    }
+  ]
+}

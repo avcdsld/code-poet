@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "The Maybe monad's fromMaybe function, which provides a default value when Nothing is encountered — the act of substituting absence with something chosen.",
+      "resonance": "When what we hoped for turns out to be Nothing, we go on with whatever default we decided on long ago.",
+      "draft": "module WhatWeSettleFor where\n\nimport Data.Maybe\n\nhoped :: Maybe a\nhoped = Nothing\n\nlife :: Int\nlife = fromMaybe 0 hoped"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "TypeScript's 'never' type represents values that can never occur — a function returning 'never' cannot successfully complete, yet here it is called 'wait'.",
+      "resonance": "The act of waiting forever is a function that promises to return but whose type guarantees it never will.",
+      "draft": "function wait(): never {\n  while (true) {}\n}\n\nconst answer: never = wait();"
+    },
+    {
+      "language": "Ruby",
+      "mechanism": "Ruby's method_missing hook intercepts calls to undefined methods — the object responds to anything you say, but has no real method to offer back.",
+      "resonance": "Like someone who answers every question without ever truly understanding, the response is always the caller's own words echoed back.",
+      "draft": "class Echo\n  def method_missing(what, *_)\n    what\n  end\nend\n\nme = Echo.new\nme.are_you_there\nme.do_you_remember\nme.say_something"
+    }
+  ]
+}

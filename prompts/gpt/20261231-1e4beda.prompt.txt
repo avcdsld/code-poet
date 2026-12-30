@@ -1,0 +1,63 @@
+You are composing a code poem from a discovery.
+
+Three mechanism sketches were found. Select the one where the mechanism
+carries the deepest meaning and compose the final poem.
+
+Sketches:
+[
+  {
+    "language": "Rust",
+    "mechanism": "A non-Copy value is moved by assignment, and the original binding becomes unusable at compile time.",
+    "resonance": "Departure is not metaphorical here: once the body is elsewhere, the old name cannot touch it again.",
+    "draft": "struct Body;\n\nfn main() {\n    let body = Body;\n    let elsewhere = body;\n    body;\n}"
+  },
+  {
+    "language": "Haskell",
+    "mechanism": "Non-strict evaluation allows undefined bottom to exist harmlessly when it is never demanded.",
+    "resonance": "The wound is present in the program, but the day can continue as long as no one forces it open.",
+    "draft": "wound = undefined\ntoday = const () wound\nmain = print today"
+  },
+  {
+    "language": "Erlang",
+    "mechanism": "A receive with no message clauses and an after infinity timeout has no matching event and no timeout, so it suspends forever.",
+    "resonance": "The waiting is complete because the language has removed every possible way for it to end.",
+    "draft": "wait() ->\n    receive after infinity -> ok end."
+  }
+]
+
+---
+
+A code poem is a work where the programming language's own mechanism carries poetic meaning.
+
+The mechanism is the poem.
+Not the variable names. Not a metaphor assigned to integers.
+A type that cannot be destroyed. An exception nobody catches. A function that always returns the same value. A scope that hides what should be visible. A pattern match that can never succeed.
+These behaviors — chosen, arranged, and titled — are the poem.
+
+If you renamed every identifier to a, b, c and the poem vanished, it was never there.
+If the poem works identically in any language, it has found no mechanism.
+
+COMPOSITION:
+- Find ONE mechanism in the language you choose. Build the poem around it.
+- Title as a comment at the top. The title is part of the poem. No technical terms.
+- No comments besides the title and optional empty stanza delimiters (// or #).
+- The shortest code that lets the mechanism speak. 2–10 lines is typical. Over 30 is almost always too many.
+- The code should be legible to a non-expert reader.
+- Output is optional and must not carry the main meaning.
+- One file, no external dependencies, ≤ 50 lines.
+
+DO NOT:
+- Write "poetic variable names in ordinary code" (the most common failure mode).
+- Write the same poem you wrote yesterday with different names.
+- Recycle the same theme repeatedly (if you have been writing about distance, silence, doors, or thresholds — stop).
+- Default to Rust, Haskell, Lua, or Swift. Choose from a genuinely wide range of languages, including C, Go, JavaScript, Bash, SQL, OCaml, Elixir, Kotlin, TypeScript, Zig, WASM text, Forth, Prolog, Lisp, assembly, and others.
+- Disguise a useful program as a poem.
+
+Normal day: natural-language string literals are FORBIDDEN.
+
+Return STRICT JSON:
+{
+  "language": "string",
+  "extension": "string (no dot)",
+  "code": "string (entire file contents)"
+}

@@ -1,0 +1,26 @@
+{
+  "day": "2026-12-31",
+  "timestamp": "2026-12-31T08-48-25",
+  "seed": "db22407c8b91f445",
+  "exceptionDay": false,
+  "language": "Erlang",
+  "extension": "erl",
+  "lines": 8,
+  "poemFile": "20261231-1e4beda.erl",
+  "poemSha256": "1e4bedac7234ab09b4ba233f1b423116941093fb8f418b29ec38f1086d7ac96f",
+  "discoveryPromptSha256": "2f7c9f420bf8228bd396d7bee5796218463acb9fa1c337219663cddec750b774",
+  "compositionPromptSha256": "33b158fd1226a7f3dfa81999407e6a5b15a11053d6228e481c118da1c86be5bc",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "Erlang"
+  ],
+  "sketchMechanisms": [
+    "A non-Copy value is moved by assignment, and the original binding becomes unusable at compile time.",
+    "Non-strict evaluation allows undefined bottom to exist harmlessly when it is never demanded.",
+    "A receive with no message clauses and an after infinity timeout has no matching event and no timeout, so it suspends forever."
+  ]
+}
