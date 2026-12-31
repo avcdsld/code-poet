@@ -1,0 +1,26 @@
+{
+  "day": "2027-01-01",
+  "timestamp": "2027-01-01T06-14-15",
+  "seed": "56bb7ffbcf7166a9",
+  "exceptionDay": false,
+  "language": "JavaScript",
+  "extension": "js",
+  "lines": 5,
+  "poemFile": "20270101-2128724.js",
+  "poemSha256": "2128724b69fbf39647d0f905af405b417e78b2456da70bf55819d0a6ebb5d0cb",
+  "discoveryPromptSha256": "079d0c15aa04998acaae0499cf895f70cefc60f342e96acdbdf83bd73d88537c",
+  "compositionPromptSha256": "5e67d1269cf8efb1bc1d77842ad3556ffe07a81e26a8fa802c1c880ff3b7ba7c",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "JavaScript"
+  ],
+  "sketchMechanisms": [
+    "Ownership moves a non-Copy value into a function, and any later use of that value is rejected at compile time.",
+    "Non-strict evaluation allows an undefined binding to exist as long as it is never demanded.",
+    "The temporal dead zone makes a lexical binding visible in scope before it is initialized, but touching it throws a ReferenceError."
+  ]
+}

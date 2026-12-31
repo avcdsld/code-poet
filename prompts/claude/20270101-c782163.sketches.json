@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "The Maybe monad's bind operator silently propagates Nothing — once any step yields Nothing, all subsequent operations are skipped without error.",
+      "resonance": "Grief works like Nothing in a monadic chain: once it enters, every future possibility quietly collapses without anyone having to say why.",
+      "draft": "after :: Maybe a\nafter = return () >>= \\_ ->\n  Nothing   >>= \\_ ->\n  return () >>= \\_ ->\n  return () >>= \\_ ->\n  return ()"
+    },
+    {
+      "language": "Go",
+      "mechanism": "A goroutine sending on a channel with no receiver blocks forever, silently deadlocking — the runtime detects it only when all goroutines are stuck.",
+      "resonance": "A voice that speaks into a channel no one listens to doesn't error — it simply waits forever, indistinguishable from patience until the whole world stops.",
+      "draft": "package main\n\nfunc main() {\n\tch := make(chan struct{})\n\tch <- struct{}{}\n}"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "TypeScript's 'never' type represents a value that can never exist; a function returning 'never' cannot successfully complete, and a variable of type 'never' cannot be assigned anything.",
+      "resonance": "Some absences are not empty — they are structurally impossible, a shape the type system proves can never be filled.",
+      "draft": "type You = never\n\nfunction reach(_: You): never {\n  throw void 0\n}\n\nconst here: You = reach(undefined as never)"
+    }
+  ]
+}

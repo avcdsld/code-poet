@@ -1,0 +1,26 @@
+{
+  "day": "2027-01-01",
+  "timestamp": "2027-01-01T06-14-47",
+  "seed": "56bb7ffbcf7166a9",
+  "exceptionDay": false,
+  "language": "Go",
+  "extension": "go",
+  "lines": 11,
+  "poemFile": "20270101-c782163.go",
+  "poemSha256": "c782163bc72e14a1ff316b7c756f6052f9f54e350687ae633932bf2faba0a659",
+  "discoveryPromptSha256": "0d4e07f77fc2017834d5a757be0850395466ef7e0b55c70513ba94e85d8f0658",
+  "compositionPromptSha256": "91e42730485e7314cbe9f6a5b9174aeb1e34ec84ee7b5c4edfdcb77d9a8d91aa",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Haskell",
+    "Go",
+    "TypeScript"
+  ],
+  "sketchMechanisms": [
+    "The Maybe monad's bind operator silently propagates Nothing — once any step yields Nothing, all subsequent operations are skipped without error.",
+    "A goroutine sending on a channel with no receiver blocks forever, silently deadlocking — the runtime detects it only when all goroutines are stuck.",
+    "TypeScript's 'never' type represents a value that can never exist; a function returning 'never' cannot successfully complete, and a variable of type 'never' cannot be assigned anything."
+  ]
+}

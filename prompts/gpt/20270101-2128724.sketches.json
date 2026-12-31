@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership moves a non-Copy value into a function, and any later use of that value is rejected at compile time.",
+      "resonance": "What has been given away cannot be given again; the compiler remembers the departure.",
+      "draft": "struct Gift;\nfn take(_: Gift) {}\nfn main() {\n    let one = Gift;\n    take(one);\n    take(one);\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Non-strict evaluation allows an undefined binding to exist as long as it is never demanded.",
+      "resonance": "An absence can remain in the program without consequence if no one forces it to answer.",
+      "draft": "unasked = undefined\nkept = 0\nmain = print kept"
+    },
+    {
+      "language": "JavaScript",
+      "mechanism": "The temporal dead zone makes a lexical binding visible in scope before it is initialized, but touching it throws a ReferenceError.",
+      "resonance": "A name can arrive before the thing itself, and reaching for it too early breaks the day.",
+      "draft": "{\n  longing;\n  let longing = 0;\n}"
+    }
+  ]
+}
