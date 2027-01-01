@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Haskell",
+      "mechanism": "The Maybe monad's fromMaybe providing a default when a value is Nothing",
+      "resonance": "When you reach for someone and find Nothing, you fall back on yourself.",
+      "draft": "self :: a -> Maybe a -> a\nself = fromMaybe\n\nreach :: Maybe a\nreach = Nothing"
+    },
+    {
+      "language": "TypeScript",
+      "mechanism": "The 'never' return type, indicating a function that never completes — combined with 'Promise<never>' to express eternal waiting",
+      "resonance": "A promise that resolves to 'never' is a commitment the language itself knows will never be fulfilled.",
+      "draft": "async function faith(): Promise<never> {\n  for (;;) {\n    await new Promise(r => setTimeout(r, Infinity));\n  }\n}"
+    },
+    {
+      "language": "GLSL",
+      "mechanism": "The discard keyword in a fragment shader, which destroys a pixel before it can be rendered — existence revoked mid-creation",
+      "resonance": "Some things are created fully formed yet never allowed to appear; discard erases what was already becoming visible.",
+      "draft": "void main() {\n  vec4 self = vec4(1.0, 1.0, 1.0, 1.0);\n  if (self == self)\n    discard;\n}"
+    }
+  ]
+}

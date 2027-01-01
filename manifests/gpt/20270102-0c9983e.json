@@ -1,0 +1,26 @@
+{
+  "day": "2027-01-02",
+  "timestamp": "2027-01-02T06-37-07",
+  "seed": "0f379f8bb4eed7df",
+  "exceptionDay": false,
+  "language": "Prolog",
+  "extension": "pl",
+  "lines": 4,
+  "poemFile": "20270102-0c9983e.pl",
+  "poemSha256": "0c9983e812d88f75a2d490ba07de05b28c0d516ff3c2b6d5d259903a7513050b",
+  "discoveryPromptSha256": "3fd0cc1ad755ba64f1ed7dd7e00019a314dc2dbac8a73a497a11ad4d2b6b2734",
+  "compositionPromptSha256": "2afd6394edbbfc70f16477e89ed04c8f04028bd3d294a3c164a0373d1fc4fb26",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "gpt-5.5",
+  "sketchLanguages": [
+    "Rust",
+    "Haskell",
+    "Prolog"
+  ],
+  "sketchMechanisms": [
+    "Ownership move semantics: passing a non-Copy value transfers it, and any later use is a compile-time error.",
+    "Lazy evaluation allows an infinite value to exist as long as only a finite prefix is demanded.",
+    "Negation as failure: a goal is treated as false when the system cannot prove it succeeds."
+  ]
+}

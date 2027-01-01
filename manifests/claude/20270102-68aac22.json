@@ -1,0 +1,26 @@
+{
+  "day": "2027-01-02",
+  "timestamp": "2027-01-02T06-37-27",
+  "seed": "0f379f8bb4eed7df",
+  "exceptionDay": false,
+  "language": "GLSL",
+  "extension": "frag",
+  "lines": 7,
+  "poemFile": "20270102-68aac22.frag",
+  "poemSha256": "68aac221bb56002c62382781e483b7c3c5a5b5069149659c2dfaee74f4247db4",
+  "discoveryPromptSha256": "d836a929f78e10c2f35d1323c31ffc4a3b7cb1bf244768f3b9f95a6ca1b1b660",
+  "compositionPromptSha256": "194a6de17c156941f9ceb1f1851490e0ad27a8bfbfd6c9ef393a979320a10b0f",
+  "rulesetVersion": "v1.0",
+  "rulesetSha256": "62c8ed887c9d3e3aec659f20ed0f4e6dd767570cd541baae5e3da7d714e53ae3",
+  "model": "claude-opus-4-6",
+  "sketchLanguages": [
+    "Haskell",
+    "TypeScript",
+    "GLSL"
+  ],
+  "sketchMechanisms": [
+    "The Maybe monad's fromMaybe providing a default when a value is Nothing",
+    "The 'never' return type, indicating a function that never completes — combined with 'Promise<never>' to express eternal waiting",
+    "The discard keyword in a fragment shader, which destroys a pixel before it can be rendered — existence revoked mid-creation"
+  ]
+}

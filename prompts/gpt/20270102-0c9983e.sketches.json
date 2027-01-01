@@ -1,0 +1,22 @@
+{
+  "sketches": [
+    {
+      "language": "Rust",
+      "mechanism": "Ownership move semantics: passing a non-Copy value transfers it, and any later use is a compile-time error.",
+      "resonance": "What is given away cannot be held again by the same hands.",
+      "draft": "struct Heart;\n\nfn give(heart: Heart) {}\n\nfn main() {\n    let mine = Heart;\n    give(mine);\n    let still_mine = mine;\n}"
+    },
+    {
+      "language": "Haskell",
+      "mechanism": "Lazy evaluation allows an infinite value to exist as long as only a finite prefix is demanded.",
+      "resonance": "Endlessness becomes survivable when the day asks for only one piece of it.",
+      "draft": "data Absence = Absence\n\nforever = repeat Absence\n\ntoday = take 1 forever"
+    },
+    {
+      "language": "Prolog",
+      "mechanism": "Negation as failure: a goal is treated as false when the system cannot prove it succeeds.",
+      "resonance": "The unproven arrival becomes a formal kind of loneliness.",
+      "draft": "waits(me).\n\narrives(me) :- fail.\n\nalone(me) :- \\+ arrives(me)."
+    }
+  ]
+}
